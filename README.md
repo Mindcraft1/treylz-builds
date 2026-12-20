@@ -1,2 +1,28 @@
-# treylz-builds
-Treylz Android test builds (APK downloads only, no code)
+# Treylz builds
+
+Android test builds of Treylz. Open a link on the phone, download, install. It updates an earlier Treylz test build and keeps your rides.
+
+**Newest build: [treylz.apk](https://github.com/Mindcraft1/treylz-builds/releases/latest/download/treylz.apk)** (also at https://app.treylz.app/download)
+
+## All builds (newest first, the last 10 are kept)
+
+### [Treylz 1.4 · 2026-12-20](https://github.com/Mindcraft1/treylz-builds/releases/tag/v1.4-2026-12-20-030c35a)
+
+[Download treylz.apk](https://github.com/Mindcraft1/treylz-builds/releases/download/v1.4-2026-12-20-030c35a/treylz.apk)
+
+- Test APKs: treylz-builds README lists every kept build with its link and notes
+
+### [Treylz 1.4 · 2026-12-20](https://github.com/Mindcraft1/treylz-builds/releases/tag/v1.4-2026-12-20-6d6bd5b)
+
+[Download treylz.apk](https://github.com/Mindcraft1/treylz-builds/releases/download/v1.4-2026-12-20-6d6bd5b/treylz.apk)
+
+- Test APKs: release notes list the changes since the previous build
+- Test APKs: publish main's builds to the public treylz-builds repo, app.treylz.app/download
+- Test APKs: build a debug APK per branch on GitHub, with a fixed download link
+- Web app: no "npm run laptop" hint on app.treylz.app
+- up
+- Keep recording when Treylz is swiped away from Recents
+- Share a ride as an image
+- Version 1.4 (versionCode 5): fixes from the 19 Dec MTB ride
+- Say so when riding on while paused; send the live link without pausing
+- Merge test: the rejoin case is now taken by the pass-aware follower
