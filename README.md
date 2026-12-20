@@ -6,6 +6,12 @@ Android test builds of Treylz. Open a link on the phone, download, install. It u
 
 ## All builds (newest first, the last 10 are kept)
 
+### [Treylz 1.4 · 2026-12-20](https://github.com/Mindcraft1/treylz-builds/releases/tag/v1.4-2026-12-20-ed0bfd7)
+
+[Download treylz.apk](https://github.com/Mindcraft1/treylz-builds/releases/download/v1.4-2026-12-20-ed0bfd7/treylz.apk)
+
+- My places: pin a place on any map, name it, see it while planning and riding
+
 ### [Treylz 1.4 · 2026-12-20](https://github.com/Mindcraft1/treylz-builds/releases/tag/v1.4-2026-12-20-a154b24)
 
 [Download treylz.apk](https://github.com/Mindcraft1/treylz-builds/releases/download/v1.4-2026-12-20-a154b24/treylz.apk)
