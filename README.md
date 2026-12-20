@@ -6,14 +6,6 @@ Android test builds of Treylz. Open a link on the phone, download, install. It u
 
 ## All builds (newest first, the last 10 are kept)
 
-### [Treylz 1.4 · 2026-12-20](https://github.com/Mindcraft1/treylz-builds/releases/tag/v1.4-2026-12-20-0766d36)
-
-[Download treylz.apk](https://github.com/Mindcraft1/treylz-builds/releases/download/v1.4-2026-12-20-0766d36/treylz.apk)
-
-- Planner: drag the route line to add a point between two others
-- My places: both Plan a route to here (one way) and Plan a loop through here
-- My places: Plan a route to here goes one way to the pin
-
 ### [Treylz 1.4 · 2026-12-20](https://github.com/Mindcraft1/treylz-builds/releases/tag/v1.4-2026-12-20-ed0bfd7)
 
 [Download treylz.apk](https://github.com/Mindcraft1/treylz-builds/releases/download/v1.4-2026-12-20-ed0bfd7/treylz.apk)
@@ -57,6 +49,14 @@ Android test builds of Treylz. Open a link on the phone, download, install. It u
 - Easier way round a steep bit: swap only the piece around a push stretch
 - Steep-climb note: lower limits on rough and wet ground
 - Steep-climb note: MTB routes climb gravel tracks by the trail limits
+
+### [Treylz 1.4 · 2026-12-20](https://github.com/Mindcraft1/treylz-builds/releases/tag/v1.4-2026-12-20-0766d36)
+
+[Download treylz.apk](https://github.com/Mindcraft1/treylz-builds/releases/download/v1.4-2026-12-20-0766d36/treylz.apk)
+
+- Planner: drag the route line to add a point between two others
+- My places: both Plan a route to here (one way) and Plan a loop through here
+- My places: Plan a route to here goes one way to the pin
 
 ### [Treylz 1.4 · 2026-12-20](https://github.com/Mindcraft1/treylz-builds/releases/tag/v1.4-2026-12-20-030c35a)
 
