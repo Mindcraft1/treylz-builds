@@ -6,6 +6,12 @@ Android test builds of Treylz. Open a link on the phone, download, install. It u
 
 ## All builds (newest first, the last 10 are kept)
 
+### [Treylz 1.4 · 2026-12-23](https://github.com/Mindcraft1/treylz-builds/releases/tag/v1.4-2026-12-23-1178975)
+
+[Download treylz.apk](https://github.com/Mindcraft1/treylz-builds/releases/download/v1.4-2026-12-23-1178975/treylz.apk)
+
+- Round trip: Hilly now really finds hillier loops, going from climb to climb
+
 ### [Treylz 1.4 · 2026-12-23](https://github.com/Mindcraft1/treylz-builds/releases/tag/v1.4-2026-12-23-150fc8a)
 
 [Download treylz.apk](https://github.com/Mindcraft1/treylz-builds/releases/download/v1.4-2026-12-23-150fc8a/treylz.apk)
@@ -88,9 +94,3 @@ Android test builds of Treylz. Open a link on the phone, download, install. It u
 - Planner: drag the route line to add a point between two others
 - My places: both Plan a route to here (one way) and Plan a loop through here
 - My places: Plan a route to here goes one way to the pin
-
-### [Treylz 1.4 · 2026-12-20](https://github.com/Mindcraft1/treylz-builds/releases/tag/v1.4-2026-12-20-030c35a)
-
-[Download treylz.apk](https://github.com/Mindcraft1/treylz-builds/releases/download/v1.4-2026-12-20-030c35a/treylz.apk)
-
-- Test APKs: treylz-builds README lists every kept build with its link and notes
