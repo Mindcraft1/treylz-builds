@@ -6,6 +6,12 @@ Android test builds of Treylz. Open a link on the phone, download, install. It u
 
 ## All builds (newest first, the last 10 are kept)
 
+### [Treylz 1.4 · 2026-12-24](https://github.com/Mindcraft1/treylz-builds/releases/tag/v1.4-2026-12-24-b4386b5)
+
+[Download treylz.apk](https://github.com/Mindcraft1/treylz-builds/releases/download/v1.4-2026-12-24-b4386b5/treylz.apk)
+
+- Steep warnings: use the road's height through tunnels and over bridges, not the ground's
+
 ### [Treylz 1.4 · 2026-12-24](https://github.com/Mindcraft1/treylz-builds/releases/tag/v1.4-2026-12-24-8063017)
 
 [Download treylz.apk](https://github.com/Mindcraft1/treylz-builds/releases/download/v1.4-2026-12-24-8063017/treylz.apk)
@@ -83,13 +89,3 @@ Android test builds of Treylz. Open a link on the phone, download, install. It u
 - Version 1.4 (versionCode 5): fixes from the 19 Dec MTB ride
 - Say so when riding on while paused; send the live link without pausing
 - Merge test: the rejoin case is now taken by the pass-aware follower
-
-### [Treylz 1.4 · 2026-12-20](https://github.com/Mindcraft1/treylz-builds/releases/tag/v1.4-2026-12-20-3054de9)
-
-[Download treylz.apk](https://github.com/Mindcraft1/treylz-builds/releases/download/v1.4-2026-12-20-3054de9/treylz.apk)
-
-- Newer build hint: GitHub test APKs show a card and a Settings dot when a newer public build is out
-- Test APKs: treylz-builds README lists every kept build with its link and notes
-- Easier way round a steep bit: swap only the piece around a push stretch
-- Steep-climb note: lower limits on rough and wet ground
-- Steep-climb note: MTB routes climb gravel tracks by the trail limits
