@@ -18,6 +18,12 @@ Android test builds of Treylz. Open a link on the phone, download, install. It u
 
 - Steep warnings: use the road's height through tunnels and over bridges, not the ground's
 
+### [Treylz 1.4 · 2026-12-24](https://github.com/Mindcraft1/treylz-builds/releases/tag/v1.4-2026-12-24-575d74c)
+
+[Download treylz.apk](https://github.com/Mindcraft1/treylz-builds/releases/download/v1.4-2026-12-24-575d74c/treylz.apk)
+
+- Show the elevation profile on a picked round trip card (#5)
+
 ### [Treylz 1.4 · 2026-12-24](https://github.com/Mindcraft1/treylz-builds/releases/tag/v1.4-2026-12-24-8063017)
 
 [Download treylz.apk](https://github.com/Mindcraft1/treylz-builds/releases/download/v1.4-2026-12-24-8063017/treylz.apk)
@@ -67,16 +73,3 @@ Android test builds of Treylz. Open a link on the phone, download, install. It u
 - Planner: drag the route line to add a point between two others
 - My places: both Plan a route to here (one way) and Plan a loop through here
 - My places: Plan a route to here goes one way to the pin
-
-### [Treylz 1.4 · 2026-12-20](https://github.com/Mindcraft1/treylz-builds/releases/tag/v1.4-2026-12-20-a154b24)
-
-[Download treylz.apk](https://github.com/Mindcraft1/treylz-builds/releases/download/v1.4-2026-12-20-a154b24/treylz.apk)
-
-- Minimal record panel: swipe up to open, swipe down to fold
-- Suggest a lower max HR when the default 190 is well above every ride
-- Newer build hint: About checks every time and says what it found; check hourly
-- Newer build hint: GitHub test APKs show a card and a Settings dot when a newer public build is out
-- Test APKs: treylz-builds README lists every kept build with its link and notes
-- Easier way round a steep bit: swap only the piece around a push stretch
-- Steep-climb note: lower limits on rough and wet ground
-- Steep-climb note: MTB routes climb gravel tracks by the trail limits
