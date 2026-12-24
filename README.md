@@ -6,6 +6,12 @@ Android test builds of Treylz. Open a link on the phone, download, install. It u
 
 ## All builds (newest first, the last 10 are kept)
 
+### [Treylz 1.4 · 2026-12-24](https://github.com/Mindcraft1/treylz-builds/releases/tag/v1.4-2026-12-24-b506d10)
+
+[Download treylz.apk](https://github.com/Mindcraft1/treylz-builds/releases/download/v1.4-2026-12-24-b506d10/treylz.apk)
+
+- Drag along an opened climb to see how steep it is at each point (#4)
+
 ### [Treylz 1.4 · 2026-12-24](https://github.com/Mindcraft1/treylz-builds/releases/tag/v1.4-2026-12-24-b4386b5)
 
 [Download treylz.apk](https://github.com/Mindcraft1/treylz-builds/releases/download/v1.4-2026-12-24-b4386b5/treylz.apk)
@@ -74,18 +80,3 @@ Android test builds of Treylz. Open a link on the phone, download, install. It u
 - Easier way round a steep bit: swap only the piece around a push stretch
 - Steep-climb note: lower limits on rough and wet ground
 - Steep-climb note: MTB routes climb gravel tracks by the trail limits
-
-### [Treylz 1.4 · 2026-12-20](https://github.com/Mindcraft1/treylz-builds/releases/tag/v1.4-2026-12-20-6d6bd5b)
-
-[Download treylz.apk](https://github.com/Mindcraft1/treylz-builds/releases/download/v1.4-2026-12-20-6d6bd5b/treylz.apk)
-
-- Test APKs: release notes list the changes since the previous build
-- Test APKs: publish main's builds to the public treylz-builds repo, app.treylz.app/download
-- Test APKs: build a debug APK per branch on GitHub, with a fixed download link
-- Web app: no "npm run laptop" hint on app.treylz.app
-- up
-- Keep recording when Treylz is swiped away from Recents
-- Share a ride as an image
-- Version 1.4 (versionCode 5): fixes from the 19 Dec MTB ride
-- Say so when riding on while paused; send the live link without pausing
-- Merge test: the rejoin case is now taken by the pass-aware follower
