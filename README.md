@@ -25,6 +25,14 @@ Android test builds of Treylz. Open a link on the phone, download, install. It u
 - Easier way: try more ways nearby, and ask to look up to 10 km further when there is none (#6)
 - Show the elevation profile on a picked round trip card (#5)
 
+### [Treylz 1.4 · 2026-12-24](https://github.com/Mindcraft1/treylz-builds/releases/tag/v1.4-2026-12-24-5da391a)
+
+[Download treylz.apk](https://github.com/Mindcraft1/treylz-builds/releases/download/v1.4-2026-12-24-5da391a/treylz.apk)
+
+- Planner: show every route warning, closures included, as "1 of 5" with arrows (#7)
+- Easier way: try more ways nearby, and ask to look up to 10 km further when there is none (#6)
+- Show the elevation profile on a picked round trip card (#5)
+
 ### [Treylz 1.4 · 2026-12-24](https://github.com/Mindcraft1/treylz-builds/releases/tag/v1.4-2026-12-24-575d74c)
 
 [Download treylz.apk](https://github.com/Mindcraft1/treylz-builds/releases/download/v1.4-2026-12-24-575d74c/treylz.apk)
@@ -65,9 +73,3 @@ Android test builds of Treylz. Open a link on the phone, download, install. It u
 - Planner: drag the route line to add a point between two others
 - My places: both Plan a route to here (one way) and Plan a loop through here
 - My places: Plan a route to here goes one way to the pin
-
-### [Treylz 1.4 · 2026-12-20](https://github.com/Mindcraft1/treylz-builds/releases/tag/v1.4-2026-12-20-ed0bfd7)
-
-[Download treylz.apk](https://github.com/Mindcraft1/treylz-builds/releases/download/v1.4-2026-12-20-ed0bfd7/treylz.apk)
-
-- My places: pin a place on any map, name it, see it while planning and riding
