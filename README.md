@@ -18,6 +18,13 @@ Android test builds of Treylz. Open a link on the phone, download, install. It u
 
 - Steep warnings: use the road's height through tunnels and over bridges, not the ground's
 
+### [Treylz 1.4 · 2026-12-24](https://github.com/Mindcraft1/treylz-builds/releases/tag/v1.4-2026-12-24-a6584f3)
+
+[Download treylz.apk](https://github.com/Mindcraft1/treylz-builds/releases/download/v1.4-2026-12-24-a6584f3/treylz.apk)
+
+- Easier way: try more ways nearby, and ask to look up to 10 km further when there is none (#6)
+- Show the elevation profile on a picked round trip card (#5)
+
 ### [Treylz 1.4 · 2026-12-24](https://github.com/Mindcraft1/treylz-builds/releases/tag/v1.4-2026-12-24-575d74c)
 
 [Download treylz.apk](https://github.com/Mindcraft1/treylz-builds/releases/download/v1.4-2026-12-24-575d74c/treylz.apk)
@@ -64,12 +71,3 @@ Android test builds of Treylz. Open a link on the phone, download, install. It u
 [Download treylz.apk](https://github.com/Mindcraft1/treylz-builds/releases/download/v1.4-2026-12-20-ed0bfd7/treylz.apk)
 
 - My places: pin a place on any map, name it, see it while planning and riding
-
-### [Treylz 1.4 · 2026-12-20](https://github.com/Mindcraft1/treylz-builds/releases/tag/v1.4-2026-12-20-ad963c8)
-
-[Download treylz.apk](https://github.com/Mindcraft1/treylz-builds/releases/download/v1.4-2026-12-20-ad963c8/treylz.apk)
-
-- Share a route as a link: a web page with map, profile and GPX for friends without the app
-- Planner: drag the route line to add a point between two others
-- My places: both Plan a route to here (one way) and Plan a loop through here
-- My places: Plan a route to here goes one way to the pin
