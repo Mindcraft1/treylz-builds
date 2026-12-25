@@ -6,6 +6,12 @@ Android test builds of Treylz. Open a link on the phone, download, install. It u
 
 ## All builds (newest first, the last 10 are kept)
 
+### [Treylz 1.4 · 2026-12-25](https://github.com/Mindcraft1/treylz-builds/releases/tag/v1.4-2026-12-25-25d1bf5)
+
+[Download treylz.apk](https://github.com/Mindcraft1/treylz-builds/releases/download/v1.4-2026-12-25-25d1bf5/treylz.apk)
+
+- Shorter Settings: one list that shows how everything is set, details a tap away
+
 ### [Treylz 1.4 · 2026-12-25](https://github.com/Mindcraft1/treylz-builds/releases/tag/v1.4-2026-12-25-7f17c34)
 
 [Download treylz.apk](https://github.com/Mindcraft1/treylz-builds/releases/download/v1.4-2026-12-25-7f17c34/treylz.apk)
@@ -68,9 +74,3 @@ Android test builds of Treylz. Open a link on the phone, download, install. It u
 [Download treylz.apk](https://github.com/Mindcraft1/treylz-builds/releases/download/v1.4-2026-12-23-150fc8a/treylz.apk)
 
 - Search for a place when planning or finding routes, offline from Swiss place names in the app
-
-### [Treylz 1.4 · 2026-12-21](https://github.com/Mindcraft1/treylz-builds/releases/tag/v1.4-2026-12-21-3cef8a1)
-
-[Download treylz.apk](https://github.com/Mindcraft1/treylz-builds/releases/download/v1.4-2026-12-21-3cef8a1/treylz.apk)
-
-- Live link: sending it is the switch; an unused link lapses after 12 h
