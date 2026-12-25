@@ -6,6 +6,17 @@ Android test builds of Treylz. Open a link on the phone, download, install. It u
 
 ## All builds (newest first, the last 10 are kept)
 
+### [Treylz 1.4 · 2026-12-25](https://github.com/Mindcraft1/treylz-builds/releases/tag/v1.4-2026-12-25-7f17c34)
+
+[Download treylz.apk](https://github.com/Mindcraft1/treylz-builds/releases/download/v1.4-2026-12-25-7f17c34/treylz.apk)
+
+- Activities: this week, last week and the year in one card, with month headings
+- Bigger map while riding: no tab bar, no empty heart rate tile
+- Climbs show their real shape, in the order ridden; same numbers and words everywhere
+- Planner: show every route warning, closures included, as "1 of 5" with arrows (#7)
+- Easier way: try more ways nearby, and ask to look up to 10 km further when there is none (#6)
+- Show the elevation profile on a picked round trip card (#5)
+
 ### [Treylz 1.4 · 2026-12-24](https://github.com/Mindcraft1/treylz-builds/releases/tag/v1.4-2026-12-24-b506d10)
 
 [Download treylz.apk](https://github.com/Mindcraft1/treylz-builds/releases/download/v1.4-2026-12-24-b506d10/treylz.apk)
@@ -63,13 +74,3 @@ Android test builds of Treylz. Open a link on the phone, download, install. It u
 [Download treylz.apk](https://github.com/Mindcraft1/treylz-builds/releases/download/v1.4-2026-12-21-3cef8a1/treylz.apk)
 
 - Live link: sending it is the switch; an unused link lapses after 12 h
-
-### [Treylz 1.4 · 2026-12-21](https://github.com/Mindcraft1/treylz-builds/releases/tag/v1.4-2026-12-21-7d306cd)
-
-[Download treylz.apk](https://github.com/Mindcraft1/treylz-builds/releases/download/v1.4-2026-12-21-7d306cd/treylz.apk)
-
-- Record screen: show a spinner while GPS and the HR sensor are still searching
-- Share a route as a link: a web page with map, profile and GPX for friends without the app
-- Planner: drag the route line to add a point between two others
-- My places: both Plan a route to here (one way) and Plan a loop through here
-- My places: Plan a route to here goes one way to the pin
