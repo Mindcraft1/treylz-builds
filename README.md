@@ -6,6 +6,12 @@ Android test builds of Treylz. Open a link on the phone, download, install. It u
 
 ## All builds (newest first, the last 10 are kept)
 
+### [Treylz 1.4 · 2026-12-26](https://github.com/Mindcraft1/treylz-builds/releases/tag/v1.4-2026-12-26-fb35c35)
+
+[Download treylz.apk](https://github.com/Mindcraft1/treylz-builds/releases/download/v1.4-2026-12-26-fb35c35/treylz.apk)
+
+- Segment replay: watch your efforts go through a segment side by side
+
 ### [Treylz 1.4 · 2026-12-26](https://github.com/Mindcraft1/treylz-builds/releases/tag/v1.4-2026-12-26-66c57b8)
 
 [Download treylz.apk](https://github.com/Mindcraft1/treylz-builds/releases/download/v1.4-2026-12-26-66c57b8/treylz.apk)
@@ -67,10 +73,4 @@ Android test builds of Treylz. Open a link on the phone, download, install. It u
 
 - Planner: show every route warning, closures included, as "1 of 5" with arrows (#7)
 - Easier way: try more ways nearby, and ask to look up to 10 km further when there is none (#6)
-- Show the elevation profile on a picked round trip card (#5)
-
-### [Treylz 1.4 · 2026-12-24](https://github.com/Mindcraft1/treylz-builds/releases/tag/v1.4-2026-12-24-575d74c)
-
-[Download treylz.apk](https://github.com/Mindcraft1/treylz-builds/releases/download/v1.4-2026-12-24-575d74c/treylz.apk)
-
 - Show the elevation profile on a picked round trip card (#5)
