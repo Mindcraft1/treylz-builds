@@ -12,6 +12,13 @@ Android test builds of Treylz. Open a link on the phone, download, install. It u
 
 - Segment replay: watch your efforts go through a segment side by side
 
+### [Treylz 1.4 · 2026-12-26](https://github.com/Mindcraft1/treylz-builds/releases/tag/v1.4-2026-12-26-f7b77ef)
+
+[Download treylz.apk](https://github.com/Mindcraft1/treylz-builds/releases/download/v1.4-2026-12-26-f7b77ef/treylz.apk)
+
+- Best run live on a segment: a trophy on the card and the map shows where it would be now
+- Map turns with you on every outdoor recording, one tap for north up
+
 ### [Treylz 1.4 · 2026-12-26](https://github.com/Mindcraft1/treylz-builds/releases/tag/v1.4-2026-12-26-a89aca0)
 
 [Download treylz.apk](https://github.com/Mindcraft1/treylz-builds/releases/download/v1.4-2026-12-26-a89aca0/treylz.apk)
@@ -65,10 +72,3 @@ Android test builds of Treylz. Open a link on the phone, download, install. It u
 [Download treylz.apk](https://github.com/Mindcraft1/treylz-builds/releases/download/v1.4-2026-12-24-b4386b5/treylz.apk)
 
 - Steep warnings: use the road's height through tunnels and over bridges, not the ground's
-
-### [Treylz 1.4 · 2026-12-24](https://github.com/Mindcraft1/treylz-builds/releases/tag/v1.4-2026-12-24-a6584f3)
-
-[Download treylz.apk](https://github.com/Mindcraft1/treylz-builds/releases/download/v1.4-2026-12-24-a6584f3/treylz.apk)
-
-- Easier way: try more ways nearby, and ask to look up to 10 km further when there is none (#6)
-- Show the elevation profile on a picked round trip card (#5)
