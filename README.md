@@ -6,6 +6,12 @@ Android test builds of Treylz. Open a link on the phone, download, install. It u
 
 ## All builds (newest first, the last 10 are kept)
 
+### [Treylz 1.4 · 2026-12-26](https://github.com/Mindcraft1/treylz-builds/releases/tag/v1.4-2026-12-26-66c57b8)
+
+[Download treylz.apk](https://github.com/Mindcraft1/treylz-builds/releases/download/v1.4-2026-12-26-66c57b8/treylz.apk)
+
+- Weather along a route: only asked for when you tap its card
+
 ### [Treylz 1.4 · 2026-12-26](https://github.com/Mindcraft1/treylz-builds/releases/tag/v1.4-2026-12-26-67af248)
 
 [Download treylz.apk](https://github.com/Mindcraft1/treylz-builds/releases/download/v1.4-2026-12-26-67af248/treylz.apk)
@@ -68,10 +74,3 @@ Android test builds of Treylz. Open a link on the phone, download, install. It u
 [Download treylz.apk](https://github.com/Mindcraft1/treylz-builds/releases/download/v1.4-2026-12-24-575d74c/treylz.apk)
 
 - Show the elevation profile on a picked round trip card (#5)
-
-### [Treylz 1.4 · 2026-12-24](https://github.com/Mindcraft1/treylz-builds/releases/tag/v1.4-2026-12-24-8063017)
-
-[Download treylz.apk](https://github.com/Mindcraft1/treylz-builds/releases/download/v1.4-2026-12-24-8063017/treylz.apk)
-
-- Test that Hilly keeps the ordinary loops
-- Round trip: Hilly never climbs less than leaving it off
