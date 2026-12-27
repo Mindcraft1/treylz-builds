@@ -6,6 +6,14 @@ Android test builds of Treylz. Open a link on the phone, download, install. It u
 
 ## All builds (newest first, the last 10 are kept)
 
+### [Treylz 1.4 · 2026-12-27](https://github.com/Mindcraft1/treylz-builds/releases/tag/v1.4-2026-12-27-4ffdfbd)
+
+[Download treylz.apk](https://github.com/Mindcraft1/treylz-builds/releases/download/v1.4-2026-12-27-4ffdfbd/treylz.apk)
+
+- Fastest 40 km and other bests no longer broken by an auto-pause over 30 seconds
+- Best run live on a segment: a trophy on the card and the map shows where it would be now
+- Map turns with you on every outdoor recording, one tap for north up
+
 ### [Treylz 1.4 · 2026-12-26](https://github.com/Mindcraft1/treylz-builds/releases/tag/v1.4-2026-12-26-fb35c35)
 
 [Download treylz.apk](https://github.com/Mindcraft1/treylz-builds/releases/download/v1.4-2026-12-26-fb35c35/treylz.apk)
@@ -66,9 +74,3 @@ Android test builds of Treylz. Open a link on the phone, download, install. It u
 [Download treylz.apk](https://github.com/Mindcraft1/treylz-builds/releases/download/v1.4-2026-12-24-b506d10/treylz.apk)
 
 - Drag along an opened climb to see how steep it is at each point (#4)
-
-### [Treylz 1.4 · 2026-12-24](https://github.com/Mindcraft1/treylz-builds/releases/tag/v1.4-2026-12-24-b4386b5)
-
-[Download treylz.apk](https://github.com/Mindcraft1/treylz-builds/releases/download/v1.4-2026-12-24-b4386b5/treylz.apk)
-
-- Steep warnings: use the road's height through tunnels and over bridges, not the ground's
