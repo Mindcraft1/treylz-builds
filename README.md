@@ -18,6 +18,13 @@ Android test builds of Treylz. Open a link on the phone, download, install. It u
 
 - Shorter About page: one line per source we must name, licences on their own page
 
+### [Treylz 1.4 · 2026-12-28](https://github.com/Mindcraft1/treylz-builds/releases/tag/v1.4-2026-12-28-6fba14c)
+
+[Download treylz.apk](https://github.com/Mindcraft1/treylz-builds/releases/download/v1.4-2026-12-28-6fba14c/treylz.apk)
+
+- Explore map: tap a road for its rides, loops from any spot, new roads, sports, municipalities, watch it grow, image
+- Shorter About page: one line per source we must name, licences on their own page
+
 ### [Treylz 1.4 · 2026-12-28](https://github.com/Mindcraft1/treylz-builds/releases/tag/v1.4-2026-12-28-b0e58b5)
 
 [Download treylz.apk](https://github.com/Mindcraft1/treylz-builds/releases/download/v1.4-2026-12-28-b0e58b5/treylz.apk)
@@ -63,10 +70,3 @@ Android test builds of Treylz. Open a link on the phone, download, install. It u
 [Download treylz.apk](https://github.com/Mindcraft1/treylz-builds/releases/download/v1.4-2026-12-26-67af248/treylz.apk)
 
 - Weather along a saved route: what it's like at each point when you'd be there
-
-### [Treylz 1.4 · 2026-12-25](https://github.com/Mindcraft1/treylz-builds/releases/tag/v1.4-2026-12-25-4822a6e)
-
-[Download treylz.apk](https://github.com/Mindcraft1/treylz-builds/releases/download/v1.4-2026-12-25-4822a6e/treylz.apk)
-
-- German: every screen looked at, missing spaces and tight labels fixed
-- German for the whole app: texts, spoken lines, server messages, with a language switch in Settings
