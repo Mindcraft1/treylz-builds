@@ -18,6 +18,14 @@ Android test builds of Treylz. Open a link on the phone, download, install. It u
 
 - Shorter About page: one line per source we must name, licences on their own page
 
+### [Treylz 1.4 · 2026-12-28](https://github.com/Mindcraft1/treylz-builds/releases/tag/v1.4-2026-12-28-91f81c7)
+
+[Download treylz.apk](https://github.com/Mindcraft1/treylz-builds/releases/download/v1.4-2026-12-28-91f81c7/treylz.apk)
+
+- Sync tests no longer fail on a busy machine
+- Explore map: tap a road for its rides, loops from any spot, new roads, sports, municipalities, watch it grow, image
+- Shorter About page: one line per source we must name, licences on their own page
+
 ### [Treylz 1.4 · 2026-12-28](https://github.com/Mindcraft1/treylz-builds/releases/tag/v1.4-2026-12-28-6fba14c)
 
 [Download treylz.apk](https://github.com/Mindcraft1/treylz-builds/releases/download/v1.4-2026-12-28-6fba14c/treylz.apk)
@@ -64,9 +72,3 @@ Android test builds of Treylz. Open a link on the phone, download, install. It u
 [Download treylz.apk](https://github.com/Mindcraft1/treylz-builds/releases/download/v1.4-2026-12-26-66c57b8/treylz.apk)
 
 - Weather along a route: only asked for when you tap its card
-
-### [Treylz 1.4 · 2026-12-26](https://github.com/Mindcraft1/treylz-builds/releases/tag/v1.4-2026-12-26-67af248)
-
-[Download treylz.apk](https://github.com/Mindcraft1/treylz-builds/releases/download/v1.4-2026-12-26-67af248/treylz.apk)
-
-- Weather along a saved route: what it's like at each point when you'd be there
