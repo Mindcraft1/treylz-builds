@@ -6,6 +6,13 @@ Android test builds of Treylz. Open a link on the phone, download, install. It u
 
 ## All builds (newest first, the last 10 are kept)
 
+### [Treylz 1.4 · 2026-12-28](https://github.com/Mindcraft1/treylz-builds/releases/tag/v1.4-2026-12-28-b0e58b5)
+
+[Download treylz.apk](https://github.com/Mindcraft1/treylz-builds/releases/download/v1.4-2026-12-28-b0e58b5/treylz.apk)
+
+- Full-screen map on saved routes, as on activities
+- Explore: roads you ride often are drawn in a deeper violet
+
 ### [Treylz 1.4 · 2026-12-27](https://github.com/Mindcraft1/treylz-builds/releases/tag/v1.4-2026-12-27-4ffdfbd)
 
 [Download treylz.apk](https://github.com/Mindcraft1/treylz-builds/releases/download/v1.4-2026-12-27-4ffdfbd/treylz.apk)
@@ -68,9 +75,3 @@ Android test builds of Treylz. Open a link on the phone, download, install. It u
 - Planner: show every route warning, closures included, as "1 of 5" with arrows (#7)
 - Easier way: try more ways nearby, and ask to look up to 10 km further when there is none (#6)
 - Show the elevation profile on a picked round trip card (#5)
-
-### [Treylz 1.4 · 2026-12-24](https://github.com/Mindcraft1/treylz-builds/releases/tag/v1.4-2026-12-24-b506d10)
-
-[Download treylz.apk](https://github.com/Mindcraft1/treylz-builds/releases/download/v1.4-2026-12-24-b506d10/treylz.apk)
-
-- Drag along an opened climb to see how steep it is at each point (#4)
