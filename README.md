@@ -42,6 +42,12 @@ Android test builds of Treylz. Open a link on the phone, download, install. It u
 - Explore map: tap a road for its rides, loops from any spot, new roads, sports, municipalities, watch it grow, image
 - Shorter About page: one line per source we must name, licences on their own page
 
+### [Treylz 1.4 · 2026-12-28](https://github.com/Mindcraft1/treylz-builds/releases/tag/v1.4-2026-12-28-35714c9)
+
+[Download treylz.apk](https://github.com/Mindcraft1/treylz-builds/releases/download/v1.4-2026-12-28-35714c9/treylz.apk)
+
+- No turn or off-route notification while the ride is on screen: buzz and voice only
+
 ### [Treylz 1.4 · 2026-12-28](https://github.com/Mindcraft1/treylz-builds/releases/tag/v1.4-2026-12-28-b0e58b5)
 
 [Download treylz.apk](https://github.com/Mindcraft1/treylz-builds/releases/download/v1.4-2026-12-28-b0e58b5/treylz.apk)
@@ -68,10 +74,4 @@ Android test builds of Treylz. Open a link on the phone, download, install. It u
 [Download treylz.apk](https://github.com/Mindcraft1/treylz-builds/releases/download/v1.4-2026-12-26-f7b77ef/treylz.apk)
 
 - Best run live on a segment: a trophy on the card and the map shows where it would be now
-- Map turns with you on every outdoor recording, one tap for north up
-
-### [Treylz 1.4 · 2026-12-26](https://github.com/Mindcraft1/treylz-builds/releases/tag/v1.4-2026-12-26-a89aca0)
-
-[Download treylz.apk](https://github.com/Mindcraft1/treylz-builds/releases/download/v1.4-2026-12-26-a89aca0/treylz.apk)
-
 - Map turns with you on every outdoor recording, one tap for north up
