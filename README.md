@@ -18,6 +18,12 @@ Android test builds of Treylz. Open a link on the phone, download, install. It u
 - iOS version: Capacitor shell, Swift plugins, KMP routing engine (#9)
 - No turn or off-route notification while the ride is on screen: buzz and voice only
 
+### [Treylz 1.4 · 2026-12-28](https://github.com/Mindcraft1/treylz-builds/releases/tag/v1.4-2026-12-28-e2c6f73)
+
+[Download treylz.apk](https://github.com/Mindcraft1/treylz-builds/releases/download/v1.4-2026-12-28-e2c6f73/treylz.apk)
+
+- Tell people about the web app: On your computer in Settings and Routes, a real first page on the web
+
 ### [Treylz 1.4 · 2026-12-28](https://github.com/Mindcraft1/treylz-builds/releases/tag/v1.4-2026-12-28-e066f52)
 
 [Download treylz.apk](https://github.com/Mindcraft1/treylz-builds/releases/download/v1.4-2026-12-28-e066f52/treylz.apk)
@@ -77,10 +83,4 @@ Android test builds of Treylz. Open a link on the phone, download, install. It u
 - Laptop: Explore's controls left of the map, and the same layout on every map page
 - iPhone: the Explore map image says Save to Files
 - iOS version: Capacitor shell, Swift plugins, KMP routing engine (#9)
-- No turn or off-route notification while the ride is on screen: buzz and voice only
-
-### [Treylz 1.4 · 2026-12-28](https://github.com/Mindcraft1/treylz-builds/releases/tag/v1.4-2026-12-28-35714c9)
-
-[Download treylz.apk](https://github.com/Mindcraft1/treylz-builds/releases/download/v1.4-2026-12-28-35714c9/treylz.apk)
-
 - No turn or off-route notification while the ride is on screen: buzz and voice only
