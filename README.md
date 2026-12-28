@@ -12,6 +12,12 @@ Android test builds of Treylz. Open a link on the phone, download, install. It u
 
 - Route overview while paused: whole profile with you on it, what's left, climbs ahead
 
+### [Treylz 1.4 · 2026-12-28](https://github.com/Mindcraft1/treylz-builds/releases/tag/v1.4-2026-12-28-c388182)
+
+[Download treylz.apk](https://github.com/Mindcraft1/treylz-builds/releases/download/v1.4-2026-12-28-c388182/treylz.apk)
+
+- Shorter About page: one line per source we must name, licences on their own page
+
 ### [Treylz 1.4 · 2026-12-28](https://github.com/Mindcraft1/treylz-builds/releases/tag/v1.4-2026-12-28-b0e58b5)
 
 [Download treylz.apk](https://github.com/Mindcraft1/treylz-builds/releases/download/v1.4-2026-12-28-b0e58b5/treylz.apk)
@@ -64,9 +70,3 @@ Android test builds of Treylz. Open a link on the phone, download, install. It u
 
 - German: every screen looked at, missing spaces and tight labels fixed
 - German for the whole app: texts, spoken lines, server messages, with a language switch in Settings
-
-### [Treylz 1.4 · 2026-12-25](https://github.com/Mindcraft1/treylz-builds/releases/tag/v1.4-2026-12-25-25d1bf5)
-
-[Download treylz.apk](https://github.com/Mindcraft1/treylz-builds/releases/download/v1.4-2026-12-25-25d1bf5/treylz.apk)
-
-- Shorter Settings: one list that shows how everything is set, details a tap away
