@@ -60,6 +60,14 @@ Android test builds of Treylz. Open a link on the phone, download, install. It u
 - Explore map: tap a road for its rides, loops from any spot, new roads, sports, municipalities, watch it grow, image
 - Shorter About page: one line per source we must name, licences on their own page
 
+### [Treylz 1.4 · 2026-12-28](https://github.com/Mindcraft1/treylz-builds/releases/tag/v1.4-2026-12-28-7615c65)
+
+[Download treylz.apk](https://github.com/Mindcraft1/treylz-builds/releases/download/v1.4-2026-12-28-7615c65/treylz.apk)
+
+- Ready to launch, the legal side: consent, terms, report and block, OpenFreeMap, own map files
+- Recording in a phone's browser: say it needs the screen on, keep it on, tell what was missed
+- Tell people about the web app: On your computer in Settings and Routes, a real first page on the web
+
 ### [Treylz 1.4 · 2026-12-28](https://github.com/Mindcraft1/treylz-builds/releases/tag/v1.4-2026-12-28-6fba14c)
 
 [Download treylz.apk](https://github.com/Mindcraft1/treylz-builds/releases/download/v1.4-2026-12-28-6fba14c/treylz.apk)
@@ -74,10 +82,3 @@ Android test builds of Treylz. Open a link on the phone, download, install. It u
 - iPhone: the Explore map image says Save to Files
 - iOS version: Capacitor shell, Swift plugins, KMP routing engine (#9)
 - No turn or off-route notification while the ride is on screen: buzz and voice only
-
-### [Treylz 1.4 · 2026-12-28](https://github.com/Mindcraft1/treylz-builds/releases/tag/v1.4-2026-12-28-2cdf20b)
-
-[Download treylz.apk](https://github.com/Mindcraft1/treylz-builds/releases/download/v1.4-2026-12-28-2cdf20b/treylz.apk)
-
-- Recording in a phone's browser: say it needs the screen on, keep it on, tell what was missed
-- Tell people about the web app: On your computer in Settings and Routes, a real first page on the web
