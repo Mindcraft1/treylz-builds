@@ -6,6 +6,20 @@ Android test builds of Treylz. Open a link on the phone, download, install. It u
 
 ## All builds (newest first, the last 10 are kept)
 
+### [Treylz 1.4 · 2026-12-29](https://github.com/Mindcraft1/treylz-builds/releases/tag/v1.4-2026-12-29-d74376e)
+
+[Download treylz.apk](https://github.com/Mindcraft1/treylz-builds/releases/download/v1.4-2026-12-29-d74376e/treylz.apk)
+
+- Surfaces from our own map files instead of Valhalla, and a map data hint before following (#21)
+
+### [Treylz 1.4 · 2026-12-29](https://github.com/Mindcraft1/treylz-builds/releases/tag/v1.4-2026-12-29-6ec2668)
+
+[Download treylz.apk](https://github.com/Mindcraft1/treylz-builds/releases/download/v1.4-2026-12-29-6ec2668/treylz.apk)
+
+- Take the one-off release check out of the test APK job
+- Temporary: check the store build's ID
+- The Google Play build is app.treylz
+
 ### [Treylz 1.4 · 2026-12-29](https://github.com/Mindcraft1/treylz-builds/releases/tag/v1.4-2026-12-29-0cceca6)
 
 [Download treylz.apk](https://github.com/Mindcraft1/treylz-builds/releases/download/v1.4-2026-12-29-0cceca6/treylz.apk)
@@ -68,20 +82,5 @@ Android test builds of Treylz. Open a link on the phone, download, install. It u
 [Download treylz.apk](https://github.com/Mindcraft1/treylz-builds/releases/download/v1.4-2026-12-28-91f81c7/treylz.apk)
 
 - Sync tests no longer fail on a busy machine
-- Explore map: tap a road for its rides, loops from any spot, new roads, sports, municipalities, watch it grow, image
-- Shorter About page: one line per source we must name, licences on their own page
-
-### [Treylz 1.4 · 2026-12-28](https://github.com/Mindcraft1/treylz-builds/releases/tag/v1.4-2026-12-28-7615c65)
-
-[Download treylz.apk](https://github.com/Mindcraft1/treylz-builds/releases/download/v1.4-2026-12-28-7615c65/treylz.apk)
-
-- Ready to launch, the legal side: consent, terms, report and block, OpenFreeMap, own map files
-- Recording in a phone's browser: say it needs the screen on, keep it on, tell what was missed
-- Tell people about the web app: On your computer in Settings and Routes, a real first page on the web
-
-### [Treylz 1.4 · 2026-12-28](https://github.com/Mindcraft1/treylz-builds/releases/tag/v1.4-2026-12-28-6fba14c)
-
-[Download treylz.apk](https://github.com/Mindcraft1/treylz-builds/releases/download/v1.4-2026-12-28-6fba14c/treylz.apk)
-
 - Explore map: tap a road for its rides, loops from any spot, new roads, sports, municipalities, watch it grow, image
 - Shorter About page: one line per source we must name, licences on their own page
