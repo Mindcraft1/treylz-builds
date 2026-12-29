@@ -12,6 +12,13 @@ Android test builds of Treylz. Open a link on the phone, download, install. It u
 
 - Surfaces from our own map files instead of Valhalla, and a map data hint before following (#21)
 
+### [Treylz 1.4 · 2026-12-29](https://github.com/Mindcraft1/treylz-builds/releases/tag/v1.4-2026-12-29-7182a88)
+
+[Download treylz.apk](https://github.com/Mindcraft1/treylz-builds/releases/download/v1.4-2026-12-29-7182a88/treylz.apk)
+
+- Move card: no line under its title; design notes
+- Warn before moving to the new app, and bring the rides over
+
 ### [Treylz 1.4 · 2026-12-29](https://github.com/Mindcraft1/treylz-builds/releases/tag/v1.4-2026-12-29-6ec2668)
 
 [Download treylz.apk](https://github.com/Mindcraft1/treylz-builds/releases/download/v1.4-2026-12-29-6ec2668/treylz.apk)
@@ -76,11 +83,3 @@ Android test builds of Treylz. Open a link on the phone, download, install. It u
 
 - iOS version: Capacitor shell, Swift plugins, KMP routing engine (#9)
 - No turn or off-route notification while the ride is on screen: buzz and voice only
-
-### [Treylz 1.4 · 2026-12-28](https://github.com/Mindcraft1/treylz-builds/releases/tag/v1.4-2026-12-28-91f81c7)
-
-[Download treylz.apk](https://github.com/Mindcraft1/treylz-builds/releases/download/v1.4-2026-12-28-91f81c7/treylz.apk)
-
-- Sync tests no longer fail on a busy machine
-- Explore map: tap a road for its rides, loops from any spot, new roads, sports, municipalities, watch it grow, image
-- Shorter About page: one line per source we must name, licences on their own page
