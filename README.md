@@ -113,11 +113,3 @@ Android test builds of Treylz. Open a link on the phone, download, install. It u
 
 - Move card: no line under its title; design notes
 - Warn before moving to the new app, and bring the rides over
-
-### [Treylz 1.4 · 2026-12-29](https://github.com/Mindcraft1/treylz-builds/releases/tag/v1.4-2026-12-29-6ec2668)
-
-[Download treylz.apk](https://github.com/Mindcraft1/treylz-builds/releases/download/v1.4-2026-12-29-6ec2668/treylz.apk) (the old app)
-
-- Take the one-off release check out of the test APK job
-- Temporary: check the store build's ID
-- The Google Play build is app.treylz
