@@ -12,6 +12,14 @@ Android test builds of Treylz. Open a link on the phone, download, install. It u
 
 - Surfaces from our own map files instead of Valhalla, and a map data hint before following (#21)
 
+### [Treylz 1.4 · 2026-12-29](https://github.com/Mindcraft1/treylz-builds/releases/tag/v1.4-2026-12-29-8887dbd)
+
+[Download treylz.apk](https://github.com/Mindcraft1/treylz-builds/releases/download/v1.4-2026-12-29-8887dbd/treylz.apk)
+
+- About says the app is moving instead of 'No newer build'
+- Move card: no line under its title; design notes
+- Warn before moving to the new app, and bring the rides over
+
 ### [Treylz 1.4 · 2026-12-29](https://github.com/Mindcraft1/treylz-builds/releases/tag/v1.4-2026-12-29-7182a88)
 
 [Download treylz.apk](https://github.com/Mindcraft1/treylz-builds/releases/download/v1.4-2026-12-29-7182a88/treylz.apk)
@@ -76,10 +84,3 @@ Android test builds of Treylz. Open a link on the phone, download, install. It u
 [Download treylz.apk](https://github.com/Mindcraft1/treylz-builds/releases/download/v1.4-2026-12-28-c388182/treylz.apk)
 
 - Shorter About page: one line per source we must name, licences on their own page
-
-### [Treylz 1.4 · 2026-12-28](https://github.com/Mindcraft1/treylz-builds/releases/tag/v1.4-2026-12-28-921599e)
-
-[Download treylz.apk](https://github.com/Mindcraft1/treylz-builds/releases/download/v1.4-2026-12-28-921599e/treylz.apk)
-
-- iOS version: Capacitor shell, Swift plugins, KMP routing engine (#9)
-- No turn or off-route notification while the ride is on screen: buzz and voice only
