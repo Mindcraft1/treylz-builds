@@ -87,25 +87,11 @@ Android test builds of Treylz. Open a link on the phone, download, install. It u
 - Move card: no line under its title; design notes
 - Warn before moving to the new app, and bring the rides over
 
-### [Treylz 1.4 · 2026-12-29](https://github.com/Mindcraft1/treylz-builds/releases/tag/v1.4-2026-12-29-7182a88)
+### [Treylz 1.4 · 2026-12-29](https://github.com/Mindcraft1/treylz-builds/releases/tag/v1.4-2026-12-29-7ce5c49)
 
-[Download treylz.apk](https://github.com/Mindcraft1/treylz-builds/releases/download/v1.4-2026-12-29-7182a88/treylz.apk) (the old app)
+[Download app.treylz.apk](https://github.com/Mindcraft1/treylz-builds/releases/download/v1.4-2026-12-29-7ce5c49/app.treylz.apk)
 
-- Move card: no line under its title; design notes
-- Warn before moving to the new app, and bring the rides over
-
-### [Treylz 1.4 · 2026-12-29](https://github.com/Mindcraft1/treylz-builds/releases/tag/v1.4-2026-12-29-6ec2668)
-
-[Download treylz.apk](https://github.com/Mindcraft1/treylz-builds/releases/download/v1.4-2026-12-29-6ec2668/treylz.apk) (the old app)
-
-- Take the one-off release check out of the test APK job
-- Temporary: check the store build's ID
-- The Google Play build is app.treylz
-
-### [Treylz 1.4 · 2026-12-29](https://github.com/Mindcraft1/treylz-builds/releases/tag/v1.4-2026-12-29-2433b5e)
-
-[Download app.treylz.apk](https://github.com/Mindcraft1/treylz-builds/releases/download/v1.4-2026-12-29-2433b5e/app.treylz.apk)
-
+- Goals: every municipality of a canton, passes and summits, own places, or a number by a date
 - Route page: how much is climbed by the point on the profile (#25)
 - Back closes an open menu first; maps open at your usual start
 - Cut page: a Cancel button, also the way back on the laptop
@@ -120,4 +106,18 @@ Android test builds of Treylz. Open a link on the phone, download, install. It u
 - Shared images carry treylz.app
 - What's new: a card after an update, and every release under About
 - Follow a route in the middle of a ride, or stop following without ending it
-- The download link gives the new app
+
+### [Treylz 1.4 · 2026-12-29](https://github.com/Mindcraft1/treylz-builds/releases/tag/v1.4-2026-12-29-7182a88)
+
+[Download treylz.apk](https://github.com/Mindcraft1/treylz-builds/releases/download/v1.4-2026-12-29-7182a88/treylz.apk) (the old app)
+
+- Move card: no line under its title; design notes
+- Warn before moving to the new app, and bring the rides over
+
+### [Treylz 1.4 · 2026-12-29](https://github.com/Mindcraft1/treylz-builds/releases/tag/v1.4-2026-12-29-6ec2668)
+
+[Download treylz.apk](https://github.com/Mindcraft1/treylz-builds/releases/download/v1.4-2026-12-29-6ec2668/treylz.apk) (the old app)
+
+- Take the one-off release check out of the test APK job
+- Temporary: check the store build's ID
+- The Google Play build is app.treylz
