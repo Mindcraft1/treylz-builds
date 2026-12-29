@@ -6,6 +6,17 @@ Android test builds of Treylz. Open a link on the phone, download, install. It u
 
 ## All builds (newest first, the last 10 are kept)
 
+### [Treylz 1.4 · 2026-12-29](https://github.com/Mindcraft1/treylz-builds/releases/tag/v1.4-2026-12-29-0cceca6)
+
+[Download treylz.apk](https://github.com/Mindcraft1/treylz-builds/releases/download/v1.4-2026-12-29-0cceca6/treylz.apk)
+
+- About: official routes link to the open data they come from
+- Lists inside a sheet scroll again (Follow a route on Record) (#20)
+- Web app: security headers; German for the server's new error text [skip ci] (#19)
+- Ready to launch, the legal side: consent, terms, report and block, OpenFreeMap, own map files
+- Recording in a phone's browser: say it needs the screen on, keep it on, tell what was missed
+- Tell people about the web app: On your computer in Settings and Routes, a real first page on the web
+
 ### [Treylz 1.4 · 2026-12-28](https://github.com/Mindcraft1/treylz-builds/releases/tag/v1.4-2026-12-28-fae7d2f)
 
 [Download treylz.apk](https://github.com/Mindcraft1/treylz-builds/releases/download/v1.4-2026-12-28-fae7d2f/treylz.apk)
@@ -74,13 +85,3 @@ Android test builds of Treylz. Open a link on the phone, download, install. It u
 
 - Explore map: tap a road for its rides, loops from any spot, new roads, sports, municipalities, watch it grow, image
 - Shorter About page: one line per source we must name, licences on their own page
-
-### [Treylz 1.4 · 2026-12-28](https://github.com/Mindcraft1/treylz-builds/releases/tag/v1.4-2026-12-28-6266381)
-
-[Download treylz.apk](https://github.com/Mindcraft1/treylz-builds/releases/download/v1.4-2026-12-28-6266381/treylz.apk)
-
-- Lists inside a sheet scroll again (Follow a route on Record) (#20)
-- Web app: security headers; German for the server's new error text [skip ci] (#19)
-- Ready to launch, the legal side: consent, terms, report and block, OpenFreeMap, own map files
-- Recording in a phone's browser: say it needs the screen on, keep it on, tell what was missed
-- Tell people about the web app: On your computer in Settings and Routes, a real first page on the web
