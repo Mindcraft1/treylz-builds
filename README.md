@@ -14,6 +14,18 @@ Android test builds of Treylz. Open a link on the phone, download, install. It u
 
 - Surfaces from our own map files instead of Valhalla, and a map data hint before following (#21)
 
+### [Treylz 1.4 · 2026-12-29](https://github.com/Mindcraft1/treylz-builds/releases/tag/v1.4-2026-12-29-ce3d19b)
+
+[Download app.treylz.apk](https://github.com/Mindcraft1/treylz-builds/releases/download/v1.4-2026-12-29-ce3d19b/app.treylz.apk)
+
+- Follow a route in the middle of a ride, or stop following without ending it
+- The download link gives the new app
+- One Android app: clearer way to bring rides over from an older build
+- One Android app and one key: test builds are app.treylz [old app]
+- About says the app is moving instead of 'No newer build'
+- Move card: no line under its title; design notes
+- Warn before moving to the new app, and bring the rides over
+
 ### [Treylz 1.4 · 2026-12-29](https://github.com/Mindcraft1/treylz-builds/releases/tag/v1.4-2026-12-29-8c206ec)
 
 [Download app.treylz.apk](https://github.com/Mindcraft1/treylz-builds/releases/download/v1.4-2026-12-29-8c206ec/app.treylz.apk)
@@ -84,9 +96,3 @@ Android test builds of Treylz. Open a link on the phone, download, install. It u
 - Sync tests no longer fail on a busy machine
 - Explore map: tap a road for its rides, loops from any spot, new roads, sports, municipalities, watch it grow, image
 - Shorter About page: one line per source we must name, licences on their own page
-
-### [Treylz 1.4 · 2026-12-28](https://github.com/Mindcraft1/treylz-builds/releases/tag/v1.4-2026-12-28-c584a94)
-
-[Download treylz.apk](https://github.com/Mindcraft1/treylz-builds/releases/download/v1.4-2026-12-28-c584a94/treylz.apk) (the old app)
-
-- Route overview while paused: whole profile with you on it, what's left, climbs ahead
