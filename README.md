@@ -71,6 +71,22 @@ Android test builds of Treylz. Open a link on the phone, download, install. It u
 - Move card: no line under its title; design notes
 - Warn before moving to the new app, and bring the rides over
 
+### [Treylz 1.4 · 2026-12-29](https://github.com/Mindcraft1/treylz-builds/releases/tag/v1.4-2026-12-29-83eefcc)
+
+[Download app.treylz.apk](https://github.com/Mindcraft1/treylz-builds/releases/download/v1.4-2026-12-29-83eefcc/app.treylz.apk)
+
+- Routes in German no longer runs off sideways at 360 px: tile labels wrap again
+- Back returns to where you were in every list, and long lists open faster
+- Whole-app test: climbing while paused, stuck sync, lost route edits, cut-off layouts
+- What's new: a card after an update, and every release under About
+- Follow a route in the middle of a ride, or stop following without ending it
+- The download link gives the new app
+- One Android app: clearer way to bring rides over from an older build
+- One Android app and one key: test builds are app.treylz [old app]
+- About says the app is moving instead of 'No newer build'
+- Move card: no line under its title; design notes
+- Warn before moving to the new app, and bring the rides over
+
 ### [Treylz 1.4 · 2026-12-29](https://github.com/Mindcraft1/treylz-builds/releases/tag/v1.4-2026-12-29-7182a88)
 
 [Download treylz.apk](https://github.com/Mindcraft1/treylz-builds/releases/download/v1.4-2026-12-29-7182a88/treylz.apk) (the old app)
@@ -100,14 +116,3 @@ Android test builds of Treylz. Open a link on the phone, download, install. It u
 - About says the app is moving instead of 'No newer build'
 - Move card: no line under its title; design notes
 - Warn before moving to the new app, and bring the rides over
-
-### [Treylz 1.4 · 2026-12-29](https://github.com/Mindcraft1/treylz-builds/releases/tag/v1.4-2026-12-29-0cceca6)
-
-[Download treylz.apk](https://github.com/Mindcraft1/treylz-builds/releases/download/v1.4-2026-12-29-0cceca6/treylz.apk) (the old app)
-
-- About: official routes link to the open data they come from
-- Lists inside a sheet scroll again (Follow a route on Record) (#20)
-- Web app: security headers; German for the server's new error text [skip ci] (#19)
-- Ready to launch, the legal side: consent, terms, report and block, OpenFreeMap, own map files
-- Recording in a phone's browser: say it needs the screen on, keep it on, tell what was missed
-- Tell people about the web app: On your computer in Settings and Routes, a real first page on the web
