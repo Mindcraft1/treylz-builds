@@ -39,6 +39,20 @@ Android test builds of Treylz. Open a link on the phone, download, install. It u
 - Move card: no line under its title; design notes
 - Warn before moving to the new app, and bring the rides over
 
+### [Treylz 1.4 · 2026-12-29](https://github.com/Mindcraft1/treylz-builds/releases/tag/v1.4-2026-12-29-98c60fa)
+
+[Download app.treylz.apk](https://github.com/Mindcraft1/treylz-builds/releases/download/v1.4-2026-12-29-98c60fa/app.treylz.apk)
+
+- Whole-app test: climbing while paused, stuck sync, lost route edits, cut-off layouts
+- What's new: a card after an update, and every release under About
+- Follow a route in the middle of a ride, or stop following without ending it
+- The download link gives the new app
+- One Android app: clearer way to bring rides over from an older build
+- One Android app and one key: test builds are app.treylz [old app]
+- About says the app is moving instead of 'No newer build'
+- Move card: no line under its title; design notes
+- Warn before moving to the new app, and bring the rides over
+
 ### [Treylz 1.4 · 2026-12-29](https://github.com/Mindcraft1/treylz-builds/releases/tag/v1.4-2026-12-29-8c206ec)
 
 [Download app.treylz.apk](https://github.com/Mindcraft1/treylz-builds/releases/download/v1.4-2026-12-29-8c206ec/app.treylz.apk)
@@ -94,9 +108,3 @@ Android test builds of Treylz. Open a link on the phone, download, install. It u
 - iPhone: the Explore map image says Save to Files
 - iOS version: Capacitor shell, Swift plugins, KMP routing engine (#9)
 - No turn or off-route notification while the ride is on screen: buzz and voice only
-
-### [Treylz 1.4 · 2026-12-28](https://github.com/Mindcraft1/treylz-builds/releases/tag/v1.4-2026-12-28-e2c6f73)
-
-[Download treylz.apk](https://github.com/Mindcraft1/treylz-builds/releases/download/v1.4-2026-12-28-e2c6f73/treylz.apk) (the old app)
-
-- Tell people about the web app: On your computer in Settings and Routes, a real first page on the web
