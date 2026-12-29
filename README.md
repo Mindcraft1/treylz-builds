@@ -102,10 +102,11 @@ Android test builds of Treylz. Open a link on the phone, download, install. It u
 - Temporary: check the store build's ID
 - The Google Play build is app.treylz
 
-### [Treylz 1.4 · 2026-12-29](https://github.com/Mindcraft1/treylz-builds/releases/tag/v1.4-2026-12-29-6b37d03)
+### [Treylz 1.4 · 2026-12-29](https://github.com/Mindcraft1/treylz-builds/releases/tag/v1.4-2026-12-29-2433b5e)
 
-[Download app.treylz.apk](https://github.com/Mindcraft1/treylz-builds/releases/download/v1.4-2026-12-29-6b37d03/app.treylz.apk)
+[Download app.treylz.apk](https://github.com/Mindcraft1/treylz-builds/releases/download/v1.4-2026-12-29-2433b5e/app.treylz.apk)
 
+- Route page: how much is climbed by the point on the profile (#25)
 - Back closes an open menu first; maps open at your usual start
 - Cut page: a Cancel button, also the way back on the laptop
 - Day one: official routes near you on an empty Routes page, riding weather on Home before the first ride
@@ -120,4 +121,3 @@ Android test builds of Treylz. Open a link on the phone, download, install. It u
 - What's new: a card after an update, and every release under About
 - Follow a route in the middle of a ride, or stop following without ending it
 - The download link gives the new app
-- One Android app: clearer way to bring rides over from an older build
