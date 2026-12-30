@@ -33,6 +33,16 @@ Android test builds of Treylz. Open a link on the phone, download, install. It u
 
 - Six more goals: your number, every direction, new roads, passes in one ride, a top in four seasons, once around a lake
 
+### [Treylz 1.4 · 2026-12-30](https://github.com/Mindcraft1/treylz-builds/releases/tag/v1.4-2026-12-30-3b7aede)
+
+[Download app.treylz.apk](https://github.com/Mindcraft1/treylz-builds/releases/download/v1.4-2026-12-30-3b7aede/app.treylz.apk)
+
+- Say ÖV instead of Zug for one-way rides
+- Shorter German on Way home
+- Way home by bike or train, one-way rides with the train, stops on the map
+- Open GPX files with Treylz (#28)
+- Goals: looking through your rides takes a moment instead of a minute, and shows how far it is
+
 ### [Treylz 1.4 · 2026-12-30](https://github.com/Mindcraft1/treylz-builds/releases/tag/v1.4-2026-12-30-34737db)
 
 [Download app.treylz.apk](https://github.com/Mindcraft1/treylz-builds/releases/download/v1.4-2026-12-30-34737db/app.treylz.apk)
@@ -85,23 +95,3 @@ Android test builds of Treylz. Open a link on the phone, download, install. It u
 - About says the app is moving instead of 'No newer build'
 - Move card: no line under its title; design notes
 - Warn before moving to the new app, and bring the rides over
-
-### [Treylz 1.4 · 2026-12-29](https://github.com/Mindcraft1/treylz-builds/releases/tag/v1.4-2026-12-29-b44e557)
-
-[Download app.treylz.apk](https://github.com/Mindcraft1/treylz-builds/releases/download/v1.4-2026-12-29-b44e557/app.treylz.apk)
-
-- What's new: real days, and several updates on one day
-- Goals with friends: ask friends to join in, see how far each one is and what you have together
-- Goals: every municipality of a canton, passes and summits, own places, or a number by a date
-- Spare key: a new password or Google brings back every synced ride
-- Open sign-up: account with email or Google, new password by email (switched off by the server)
-- Route page: how much is climbed by the point on the profile (#25)
-- Back closes an open menu first; maps open at your usual start
-- Cut page: a Cancel button, also the way back on the laptop
-- Day one: official routes near you on an empty Routes page, riding weather on Home before the first ride
-- Routes in German no longer runs off sideways at 360 px: tile labels wrap again
-- Routes in German no longer runs off sideways at 360 px: tile labels wrap again
-- Cut off the end of a ride when you forgot to stop
-- Name a new ride by where it went
-- Find a ride by its name, month or a place it went through
-- Back returns to where you were in every list, and long lists open faster
