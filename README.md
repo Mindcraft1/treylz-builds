@@ -8,6 +8,12 @@ Android test builds of Treylz. Open a link on the phone, download, install. It u
 
 ## All builds (newest first, the last 10 are kept)
 
+### [Treylz 1.4 · 2026-12-30](https://github.com/Mindcraft1/treylz-builds/releases/tag/v1.4-2026-12-30-80de63c)
+
+[Download app.treylz.apk](https://github.com/Mindcraft1/treylz-builds/releases/download/v1.4-2026-12-30-80de63c/app.treylz.apk)
+
+- Six more goals: your number, every direction, new roads, passes in one ride, a top in four seasons, once around a lake
+
 ### [Treylz 1.4 · 2026-12-30](https://github.com/Mindcraft1/treylz-builds/releases/tag/v1.4-2026-12-30-7b2f277)
 
 [Download app.treylz.apk](https://github.com/Mindcraft1/treylz-builds/releases/download/v1.4-2026-12-30-7b2f277/app.treylz.apk)
@@ -113,22 +119,6 @@ Android test builds of Treylz. Open a link on the phone, download, install. It u
 
 [Download treylz.apk](https://github.com/Mindcraft1/treylz-builds/releases/download/v1.4-2026-12-29-8887dbd/treylz.apk) (the old app)
 
-- About says the app is moving instead of 'No newer build'
-- Move card: no line under its title; design notes
-- Warn before moving to the new app, and bring the rides over
-
-### [Treylz 1.4 · 2026-12-29](https://github.com/Mindcraft1/treylz-builds/releases/tag/v1.4-2026-12-29-83eefcc)
-
-[Download app.treylz.apk](https://github.com/Mindcraft1/treylz-builds/releases/download/v1.4-2026-12-29-83eefcc/app.treylz.apk)
-
-- Routes in German no longer runs off sideways at 360 px: tile labels wrap again
-- Back returns to where you were in every list, and long lists open faster
-- Whole-app test: climbing while paused, stuck sync, lost route edits, cut-off layouts
-- What's new: a card after an update, and every release under About
-- Follow a route in the middle of a ride, or stop following without ending it
-- The download link gives the new app
-- One Android app: clearer way to bring rides over from an older build
-- One Android app and one key: test builds are app.treylz [old app]
 - About says the app is moving instead of 'No newer build'
 - Move card: no line under its title; design notes
 - Warn before moving to the new app, and bring the rides over
