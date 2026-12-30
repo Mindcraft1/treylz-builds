@@ -8,6 +8,12 @@ Android test builds of Treylz. Open a link on the phone, download, install. It u
 
 ## All builds (newest first, the last 10 are kept)
 
+### [Treylz 1.4 · 2026-12-30](https://github.com/Mindcraft1/treylz-builds/releases/tag/v1.4-2026-12-30-7b2f277)
+
+[Download app.treylz.apk](https://github.com/Mindcraft1/treylz-builds/releases/download/v1.4-2026-12-30-7b2f277/app.treylz.apk)
+
+- Goals: every canton, a height ladder, and a look at a route before choosing it
+
 ### [Treylz 1.4 · 2026-12-30](https://github.com/Mindcraft1/treylz-builds/releases/tag/v1.4-2026-12-30-339af11)
 
 [Download app.treylz.apk](https://github.com/Mindcraft1/treylz-builds/releases/download/v1.4-2026-12-30-339af11/app.treylz.apk)
@@ -126,23 +132,3 @@ Android test builds of Treylz. Open a link on the phone, download, install. It u
 - About says the app is moving instead of 'No newer build'
 - Move card: no line under its title; design notes
 - Warn before moving to the new app, and bring the rides over
-
-### [Treylz 1.4 · 2026-12-29](https://github.com/Mindcraft1/treylz-builds/releases/tag/v1.4-2026-12-29-7ce5c49)
-
-[Download app.treylz.apk](https://github.com/Mindcraft1/treylz-builds/releases/download/v1.4-2026-12-29-7ce5c49/app.treylz.apk)
-
-- Goals: every municipality of a canton, passes and summits, own places, or a number by a date
-- Route page: how much is climbed by the point on the profile (#25)
-- Back closes an open menu first; maps open at your usual start
-- Cut page: a Cancel button, also the way back on the laptop
-- Day one: official routes near you on an empty Routes page, riding weather on Home before the first ride
-- Routes in German no longer runs off sideways at 360 px: tile labels wrap again
-- Routes in German no longer runs off sideways at 360 px: tile labels wrap again
-- Cut off the end of a ride when you forgot to stop
-- Name a new ride by where it went
-- Find a ride by its name, month or a place it went through
-- Back returns to where you were in every list, and long lists open faster
-- Whole-app test: climbing while paused, stuck sync, lost route edits, cut-off layouts
-- Shared images carry treylz.app
-- What's new: a card after an update, and every release under About
-- Follow a route in the middle of a ride, or stop following without ending it
