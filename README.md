@@ -14,6 +14,12 @@ Android test builds of Treylz. Open a link on the phone, download, install. It u
 
 - Every direction: only rides from home or back to it count
 
+### [Treylz 1.4 · 2026-12-30](https://github.com/Mindcraft1/treylz-builds/releases/tag/v1.4-2026-12-30-8e4bd52)
+
+[Download app.treylz.apk](https://github.com/Mindcraft1/treylz-builds/releases/download/v1.4-2026-12-30-8e4bd52/app.treylz.apk)
+
+- Goals: looking through your rides takes a moment instead of a minute, and shows how far it is
+
 ### [Treylz 1.4 · 2026-12-30](https://github.com/Mindcraft1/treylz-builds/releases/tag/v1.4-2026-12-30-80de63c)
 
 [Download app.treylz.apk](https://github.com/Mindcraft1/treylz-builds/releases/download/v1.4-2026-12-30-80de63c/app.treylz.apk)
@@ -105,16 +111,6 @@ Android test builds of Treylz. Open a link on the phone, download, install. It u
 - What's new: a card after an update, and every release under About
 - Follow a route in the middle of a ride, or stop following without ending it
 - The download link gives the new app
-- One Android app: clearer way to bring rides over from an older build
-- One Android app and one key: test builds are app.treylz [old app]
-- About says the app is moving instead of 'No newer build'
-- Move card: no line under its title; design notes
-- Warn before moving to the new app, and bring the rides over
-
-### [Treylz 1.4 · 2026-12-29](https://github.com/Mindcraft1/treylz-builds/releases/tag/v1.4-2026-12-29-8c206ec)
-
-[Download app.treylz.apk](https://github.com/Mindcraft1/treylz-builds/releases/download/v1.4-2026-12-29-8c206ec/app.treylz.apk)
-
 - One Android app: clearer way to bring rides over from an older build
 - One Android app and one key: test builds are app.treylz [old app]
 - About says the app is moving instead of 'No newer build'
