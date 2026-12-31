@@ -8,6 +8,20 @@ Android test builds of Treylz. Open a link on the phone, download, install. It u
 
 ## All builds (newest first, the last 10 are kept)
 
+### [Treylz 1.4 · 2026-12-31](https://github.com/Mindcraft1/treylz-builds/releases/tag/untagged-2ecbd5a9262ed9dd33bd)
+
+[Download app.treylz.apk](https://github.com/Mindcraft1/treylz-builds/releases/download/v1.4-2026-12-31-d43abfc/app.treylz.apk)
+
+- Route links and the training load formula sync between devices
+- Goals an older version skipped now sync after the update
+- Route planner shows a route the way the saved route page does
+
+### [Treylz 1.4 · 2026-12-31](https://github.com/Mindcraft1/treylz-builds/releases/tag/v1.4-2026-12-31-b493ea9)
+
+[Download app.treylz.apk](https://github.com/Mindcraft1/treylz-builds/releases/download/v1.4-2026-12-31-b493ea9/app.treylz.apk)
+
+- Sign-up codes: say to look in the spam folder too
+
 ### [Treylz 1.4 · 2026-12-31](https://github.com/Mindcraft1/treylz-builds/releases/tag/v1.4-2026-12-31-a1a384b)
 
 [Download app.treylz.apk](https://github.com/Mindcraft1/treylz-builds/releases/download/v1.4-2026-12-31-a1a384b/app.treylz.apk)
@@ -62,20 +76,4 @@ Android test builds of Treylz. Open a link on the phone, download, install. It u
 
 [Download app.treylz.apk](https://github.com/Mindcraft1/treylz-builds/releases/download/v1.4-2026-12-30-8e4bd52/app.treylz.apk)
 
-- Goals: looking through your rides takes a moment instead of a minute, and shows how far it is
-
-### [Treylz 1.4 · 2026-12-30](https://github.com/Mindcraft1/treylz-builds/releases/tag/v1.4-2026-12-30-80de63c)
-
-[Download app.treylz.apk](https://github.com/Mindcraft1/treylz-builds/releases/download/v1.4-2026-12-30-80de63c/app.treylz.apk)
-
-- Six more goals: your number, every direction, new roads, passes in one ride, a top in four seasons, once around a lake
-
-### [Treylz 1.4 · 2026-12-30](https://github.com/Mindcraft1/treylz-builds/releases/tag/v1.4-2026-12-30-3b7aede)
-
-[Download app.treylz.apk](https://github.com/Mindcraft1/treylz-builds/releases/download/v1.4-2026-12-30-3b7aede/app.treylz.apk)
-
-- Say ÖV instead of Zug for one-way rides
-- Shorter German on Way home
-- Way home by bike or train, one-way rides with the train, stops on the map
-- Open GPX files with Treylz (#28)
 - Goals: looking through your rides takes a moment instead of a minute, and shows how far it is
