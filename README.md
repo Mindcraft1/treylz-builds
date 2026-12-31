@@ -33,6 +33,19 @@ Android test builds of Treylz. Open a link on the phone, download, install. It u
 
 - Sign-up codes: say to look in the spam folder too
 
+### [Treylz 1.4 · 2026-12-31](https://github.com/Mindcraft1/treylz-builds/releases/tag/v1.4-2026-12-31-a3f6011)
+
+[Download app.treylz.apk](https://github.com/Mindcraft1/treylz-builds/releases/download/v1.4-2026-12-31-a3f6011/app.treylz.apk)
+
+- Usage page for admins
+- Goals: draw every goal's picture in the list, also when its progress comes a moment later
+- Account & sync says what happens to your rides; signing in is the only way to add a device
+- Hold back the What's new line about accounts for now
+- Keep accounts on one device apart: ask before a new account takes the rides there; background sync no longer makes Account & sync flicker
+- Show each setting only where it works; warn about rides only in a browser
+- What's new: Treylz accounts for everyone
+- Sign-up codes: say to look in the spam folder too
+
 ### [Treylz 1.4 · 2026-12-31](https://github.com/Mindcraft1/treylz-builds/releases/tag/v1.4-2026-12-31-a1a384b)
 
 [Download app.treylz.apk](https://github.com/Mindcraft1/treylz-builds/releases/download/v1.4-2026-12-31-a1a384b/app.treylz.apk)
@@ -81,9 +94,3 @@ Android test builds of Treylz. Open a link on the phone, download, install. It u
 - Show each setting only where it works; warn about rides only in a browser
 - What's new: Treylz accounts for everyone
 - Sign-up codes: say to look in the spam folder too
-
-### [Treylz 1.4 · 2026-12-31](https://github.com/Mindcraft1/treylz-builds/releases/tag/v1.4-2026-12-31-1cafc4f)
-
-[Download app.treylz.apk](https://github.com/Mindcraft1/treylz-builds/releases/download/v1.4-2026-12-31-1cafc4f/app.treylz.apk)
-
-- Zoom into part of a climb with two fingers
