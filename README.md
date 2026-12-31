@@ -42,6 +42,13 @@ Android test builds of Treylz. Open a link on the phone, download, install. It u
 - Goals an older version skipped now sync after the update
 - Route planner shows a route the way the saved route page does
 
+### [Treylz 1.4 · 2026-12-31](https://github.com/Mindcraft1/treylz-builds/releases/tag/v1.4-2026-12-31-706cda8)
+
+[Download app.treylz.apk](https://github.com/Mindcraft1/treylz-builds/releases/download/v1.4-2026-12-31-706cda8/app.treylz.apk)
+
+- Show each setting only where it works; warn about rides only in a browser
+- Sign-up codes: say to look in the spam folder too
+
 ### [Treylz 1.4 · 2026-12-31](https://github.com/Mindcraft1/treylz-builds/releases/tag/v1.4-2026-12-31-1cafc4f)
 
 [Download app.treylz.apk](https://github.com/Mindcraft1/treylz-builds/releases/download/v1.4-2026-12-31-1cafc4f/app.treylz.apk)
@@ -70,10 +77,4 @@ Android test builds of Treylz. Open a link on the phone, download, install. It u
 [Download app.treylz.apk](https://github.com/Mindcraft1/treylz-builds/releases/download/v1.4-2026-12-30-92802ca/app.treylz.apk)
 
 - Open GPX files with Treylz (#28)
-- Goals: looking through your rides takes a moment instead of a minute, and shows how far it is
-
-### [Treylz 1.4 · 2026-12-30](https://github.com/Mindcraft1/treylz-builds/releases/tag/v1.4-2026-12-30-8e4bd52)
-
-[Download app.treylz.apk](https://github.com/Mindcraft1/treylz-builds/releases/download/v1.4-2026-12-30-8e4bd52/app.treylz.apk)
-
 - Goals: looking through your rides takes a moment instead of a minute, and shows how far it is
