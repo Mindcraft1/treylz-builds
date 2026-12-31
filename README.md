@@ -8,6 +8,12 @@ Android test builds of Treylz. Open a link on the phone, download, install. It u
 
 ## All builds (newest first, the last 10 are kept)
 
+### [Treylz 1.4 · 2026-12-31](https://github.com/Mindcraft1/treylz-builds/releases/tag/v1.4-2026-12-31-1cafc4f)
+
+[Download app.treylz.apk](https://github.com/Mindcraft1/treylz-builds/releases/download/v1.4-2026-12-31-1cafc4f/app.treylz.apk)
+
+- Zoom into part of a climb with two fingers
+
 ### [Treylz 1.4 · 2026-12-31](https://github.com/Mindcraft1/treylz-builds/releases/tag/v1.4-2026-12-31-addaa93)
 
 [Download app.treylz.apk](https://github.com/Mindcraft1/treylz-builds/releases/download/v1.4-2026-12-31-addaa93/app.treylz.apk)
@@ -88,9 +94,3 @@ Android test builds of Treylz. Open a link on the phone, download, install. It u
 - Cut off the end of a ride when you forgot to stop
 - Name a new ride by where it went
 - Find a ride by its name, month or a place it went through
-
-### [Treylz 1.4 · 2026-12-29](https://github.com/Mindcraft1/treylz-builds/releases/tag/v1.4-2026-12-29-d74376e)
-
-[Download treylz.apk](https://github.com/Mindcraft1/treylz-builds/releases/download/v1.4-2026-12-29-d74376e/treylz.apk) (the old app)
-
-- Surfaces from our own map files instead of Valhalla, and a map data hint before following (#21)
