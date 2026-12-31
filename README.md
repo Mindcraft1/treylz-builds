@@ -88,10 +88,17 @@ Android test builds of Treylz. Open a link on the phone, download, install. It u
 - Show each setting only where it works; warn about rides only in a browser
 - Sign-up codes: say to look in the spam folder too
 
-### [Treylz 1.4 · 2026-12-31](https://github.com/Mindcraft1/treylz-builds/releases/tag/v1.4-2026-12-31-621592e)
+### [Treylz 1.4 · 2026-12-31](https://github.com/Mindcraft1/treylz-builds/releases/tag/v1.4-2026-12-31-6f085b3)
 
-[Download app.treylz.apk](https://github.com/Mindcraft1/treylz-builds/releases/download/v1.4-2026-12-31-621592e/app.treylz.apk)
+[Download app.treylz.apk](https://github.com/Mindcraft1/treylz-builds/releases/download/v1.4-2026-12-31-6f085b3/app.treylz.apk)
 
+- Following a route: where to go next stands out, also at the turns
+- Live link: send the route's heights and progress
+- Ride page: where you stopped and for how long
+- Following a route: segments that go another way no longer cover it
+- Usage page for admins
+- Goals: draw every goal's picture in the list, also when its progress comes a moment later
+- Account & sync says what happens to your rides; signing in is the only way to add a device
 - Hold back the What's new line about accounts for now
 - Keep accounts on one device apart: ask before a new account takes the rides there; background sync no longer makes Account & sync flicker
 - Show each setting only where it works; warn about rides only in a browser
