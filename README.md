@@ -15,6 +15,12 @@ Android test builds of Treylz. Open a link on the phone, download, install. It u
 - Pick an imported route's type before saving it and next to its name
 - German for the server's 'This ride can’t be loaded right now'
 
+### [Treylz 1.4 · 2026-12-31](https://github.com/Mindcraft1/treylz-builds/releases/tag/v1.4-2026-12-31-a07a1d3)
+
+[Download app.treylz.apk](https://github.com/Mindcraft1/treylz-builds/releases/download/v1.4-2026-12-31-a07a1d3/app.treylz.apk)
+
+- Route planner shows a route the way the saved route page does
+
 ### [Treylz 1.4 · 2026-12-31](https://github.com/Mindcraft1/treylz-builds/releases/tag/v1.4-2026-12-31-1cafc4f)
 
 [Download app.treylz.apk](https://github.com/Mindcraft1/treylz-builds/releases/download/v1.4-2026-12-31-1cafc4f/app.treylz.apk)
@@ -75,9 +81,3 @@ Android test builds of Treylz. Open a link on the phone, download, install. It u
 - Way home by bike or train, one-way rides with the train, stops on the map
 - Open GPX files with Treylz (#28)
 - Goals: looking through your rides takes a moment instead of a minute, and shows how far it is
-
-### [Treylz 1.4 · 2026-12-30](https://github.com/Mindcraft1/treylz-builds/releases/tag/v1.4-2026-12-30-7b2f277)
-
-[Download app.treylz.apk](https://github.com/Mindcraft1/treylz-builds/releases/download/v1.4-2026-12-30-7b2f277/app.treylz.apk)
-
-- Goals: every canton, a height ladder, and a look at a route before choosing it
