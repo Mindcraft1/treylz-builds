@@ -70,19 +70,20 @@ Android test builds of Treylz. Open a link on the phone, download, install. It u
 - What's new: Treylz accounts for everyone
 - Sign-up codes: say to look in the spam folder too
 
+### [Treylz 1.4 · 2026-12-31](https://github.com/Mindcraft1/treylz-builds/releases/tag/v1.4-2026-12-31-4314376)
+
+[Download app.treylz.apk](https://github.com/Mindcraft1/treylz-builds/releases/download/v1.4-2026-12-31-4314376/app.treylz.apk)
+
+- Goals: draw every goal's picture in the list, also when its progress comes a moment later
+- Account & sync says what happens to your rides; signing in is the only way to add a device
+- Hold back the What's new line about accounts for now
+- Keep accounts on one device apart: ask before a new account takes the rides there; background sync no longer makes Account & sync flicker
+- Show each setting only where it works; warn about rides only in a browser
+- What's new: Treylz accounts for everyone
+- Sign-up codes: say to look in the spam folder too
+
 ### [Treylz 1.4 · 2026-12-31](https://github.com/Mindcraft1/treylz-builds/releases/tag/v1.4-2026-12-31-1cafc4f)
 
 [Download app.treylz.apk](https://github.com/Mindcraft1/treylz-builds/releases/download/v1.4-2026-12-31-1cafc4f/app.treylz.apk)
 
 - Zoom into part of a climb with two fingers
-
-### [Treylz 1.4 · 2026-12-31](https://github.com/Mindcraft1/treylz-builds/releases/tag/v1.4-2026-12-31-addaa93)
-
-[Download app.treylz.apk](https://github.com/Mindcraft1/treylz-builds/releases/download/v1.4-2026-12-31-addaa93/app.treylz.apk)
-
-- Warn in the browser when the screen may turn off
-- Say ÖV instead of Zug for one-way rides
-- Shorter German on Way home
-- Way home by bike or train, one-way rides with the train, stops on the map
-- Open GPX files with Treylz (#28)
-- Goals: looking through your rides takes a moment instead of a minute, and shows how far it is
