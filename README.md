@@ -8,6 +8,12 @@ Android test builds of Treylz. Open a link on the phone, download, install. It u
 
 ## All builds (newest first, the last 10 are kept)
 
+### [Treylz 1.4 · 2026-12-31](https://github.com/Mindcraft1/treylz-builds/releases/tag/v1.4-2026-12-31-be1012a)
+
+[Download app.treylz.apk](https://github.com/Mindcraft1/treylz-builds/releases/download/v1.4-2026-12-31-be1012a/app.treylz.apk)
+
+- Treylz speaks French: every text, the voice, Android and iPhone texts
+
 ### [Treylz 1.4 · 2026-12-31](https://github.com/Mindcraft1/treylz-builds/releases/tag/v1.4-2026-12-31-57af6dd)
 
 [Download app.treylz.apk](https://github.com/Mindcraft1/treylz-builds/releases/download/v1.4-2026-12-31-57af6dd/app.treylz.apk)
@@ -98,10 +104,3 @@ Android test builds of Treylz. Open a link on the phone, download, install. It u
 [Download app.treylz.apk](https://github.com/Mindcraft1/treylz-builds/releases/download/v1.4-2026-12-31-a07a1d3/app.treylz.apk)
 
 - Route planner shows a route the way the saved route page does
-
-### [Treylz 1.4 · 2026-12-31](https://github.com/Mindcraft1/treylz-builds/releases/tag/v1.4-2026-12-31-a1a384b)
-
-[Download app.treylz.apk](https://github.com/Mindcraft1/treylz-builds/releases/download/v1.4-2026-12-31-a1a384b/app.treylz.apk)
-
-- Pick an imported route's type before saving it and next to its name
-- German for the server's 'This ride can’t be loaded right now'
