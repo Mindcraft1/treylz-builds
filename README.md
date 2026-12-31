@@ -49,6 +49,16 @@ Android test builds of Treylz. Open a link on the phone, download, install. It u
 - Show each setting only where it works; warn about rides only in a browser
 - Sign-up codes: say to look in the spam folder too
 
+### [Treylz 1.4 · 2026-12-31](https://github.com/Mindcraft1/treylz-builds/releases/tag/v1.4-2026-12-31-621592e)
+
+[Download app.treylz.apk](https://github.com/Mindcraft1/treylz-builds/releases/download/v1.4-2026-12-31-621592e/app.treylz.apk)
+
+- Hold back the What's new line about accounts for now
+- Keep accounts on one device apart: ask before a new account takes the rides there; background sync no longer makes Account & sync flicker
+- Show each setting only where it works; warn about rides only in a browser
+- What's new: Treylz accounts for everyone
+- Sign-up codes: say to look in the spam folder too
+
 ### [Treylz 1.4 · 2026-12-31](https://github.com/Mindcraft1/treylz-builds/releases/tag/v1.4-2026-12-31-1cafc4f)
 
 [Download app.treylz.apk](https://github.com/Mindcraft1/treylz-builds/releases/download/v1.4-2026-12-31-1cafc4f/app.treylz.apk)
@@ -71,10 +81,3 @@ Android test builds of Treylz. Open a link on the phone, download, install. It u
 [Download app.treylz.apk](https://github.com/Mindcraft1/treylz-builds/releases/download/v1.4-2026-12-30-e2c3f27/app.treylz.apk)
 
 - Every direction: only rides from home or back to it count
-
-### [Treylz 1.4 · 2026-12-30](https://github.com/Mindcraft1/treylz-builds/releases/tag/v1.4-2026-12-30-92802ca)
-
-[Download app.treylz.apk](https://github.com/Mindcraft1/treylz-builds/releases/download/v1.4-2026-12-30-92802ca/app.treylz.apk)
-
-- Open GPX files with Treylz (#28)
-- Goals: looking through your rides takes a moment instead of a minute, and shows how far it is
