@@ -81,17 +81,11 @@ Android test builds of Treylz. Open a link on the phone, download, install. It u
 - Goals an older version skipped now sync after the update
 - Route planner shows a route the way the saved route page does
 
-### [Treylz 1.4 · 2026-12-31](https://github.com/Mindcraft1/treylz-builds/releases/tag/v1.4-2026-12-31-706cda8)
+### [Treylz 1.4 · 2026-12-31](https://github.com/Mindcraft1/treylz-builds/releases/tag/v1.4-2026-12-31-90b6a29)
 
-[Download app.treylz.apk](https://github.com/Mindcraft1/treylz-builds/releases/download/v1.4-2026-12-31-706cda8/app.treylz.apk)
+[Download app.treylz.apk](https://github.com/Mindcraft1/treylz-builds/releases/download/v1.4-2026-12-31-90b6a29/app.treylz.apk)
 
-- Show each setting only where it works; warn about rides only in a browser
-- Sign-up codes: say to look in the spam folder too
-
-### [Treylz 1.4 · 2026-12-31](https://github.com/Mindcraft1/treylz-builds/releases/tag/v1.4-2026-12-31-6f085b3)
-
-[Download app.treylz.apk](https://github.com/Mindcraft1/treylz-builds/releases/download/v1.4-2026-12-31-6f085b3/app.treylz.apk)
-
+- Timetable shows the next departures in Treylz
 - Following a route: where to go next stands out, also at the turns
 - Live link: send the route's heights and progress
 - Ride page: where you stopped and for how long
@@ -103,4 +97,11 @@ Android test builds of Treylz. Open a link on the phone, download, install. It u
 - Keep accounts on one device apart: ask before a new account takes the rides there; background sync no longer makes Account & sync flicker
 - Show each setting only where it works; warn about rides only in a browser
 - What's new: Treylz accounts for everyone
+- Sign-up codes: say to look in the spam folder too
+
+### [Treylz 1.4 · 2026-12-31](https://github.com/Mindcraft1/treylz-builds/releases/tag/v1.4-2026-12-31-706cda8)
+
+[Download app.treylz.apk](https://github.com/Mindcraft1/treylz-builds/releases/download/v1.4-2026-12-31-706cda8/app.treylz.apk)
+
+- Show each setting only where it works; warn about rides only in a browser
 - Sign-up codes: say to look in the spam folder too
