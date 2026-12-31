@@ -16,6 +16,17 @@ Android test builds of Treylz. Open a link on the phone, download, install. It u
 - Goals an older version skipped now sync after the update
 - Route planner shows a route the way the saved route page does
 
+### [Treylz 1.4 · 2026-12-31](https://github.com/Mindcraft1/treylz-builds/releases/tag/v1.4-2026-12-31-d112c9c)
+
+[Download app.treylz.apk](https://github.com/Mindcraft1/treylz-builds/releases/download/v1.4-2026-12-31-d112c9c/app.treylz.apk)
+
+- Account & sync says what happens to your rides; signing in is the only way to add a device
+- Hold back the What's new line about accounts for now
+- Keep accounts on one device apart: ask before a new account takes the rides there; background sync no longer makes Account & sync flicker
+- Show each setting only where it works; warn about rides only in a browser
+- What's new: Treylz accounts for everyone
+- Sign-up codes: say to look in the spam folder too
+
 ### [Treylz 1.4 · 2026-12-31](https://github.com/Mindcraft1/treylz-builds/releases/tag/v1.4-2026-12-31-b493ea9)
 
 [Download app.treylz.apk](https://github.com/Mindcraft1/treylz-builds/releases/download/v1.4-2026-12-31-b493ea9/app.treylz.apk)
@@ -75,9 +86,3 @@ Android test builds of Treylz. Open a link on the phone, download, install. It u
 - Way home by bike or train, one-way rides with the train, stops on the map
 - Open GPX files with Treylz (#28)
 - Goals: looking through your rides takes a moment instead of a minute, and shows how far it is
-
-### [Treylz 1.4 · 2026-12-30](https://github.com/Mindcraft1/treylz-builds/releases/tag/v1.4-2026-12-30-e2c3f27)
-
-[Download app.treylz.apk](https://github.com/Mindcraft1/treylz-builds/releases/download/v1.4-2026-12-30-e2c3f27/app.treylz.apk)
-
-- Every direction: only rides from home or back to it count
