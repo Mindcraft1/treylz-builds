@@ -8,6 +8,12 @@ Android test builds of Treylz. Open a link on the phone, download, install. It u
 
 ## All builds (newest first, the last 10 are kept)
 
+### [Treylz 1.4 · 2027-01-01](https://github.com/Mindcraft1/treylz-builds/releases/tag/v1.4-2027-01-01-a6a1c65)
+
+[Download app.treylz.apk](https://github.com/Mindcraft1/treylz-builds/releases/download/v1.4-2027-01-01-a6a1c65/app.treylz.apk)
+
+- Round trip: Other loops brings new loops each time, Flat finds much flatter ones
+
 ### [Treylz 1.4 · 2027-01-01](https://github.com/Mindcraft1/treylz-builds/releases/tag/v1.4-2027-01-01-c752d2d)
 
 [Download app.treylz.apk](https://github.com/Mindcraft1/treylz-builds/releases/download/v1.4-2027-01-01-c752d2d/app.treylz.apk)
@@ -62,9 +68,3 @@ Android test builds of Treylz. Open a link on the phone, download, install. It u
 [Download app.treylz.apk](https://github.com/Mindcraft1/treylz-builds/releases/download/v1.4-2027-01-01-34b63c0/app.treylz.apk)
 
 - All time beside the years: summary card, Stats and Records
-
-### [Treylz 1.4 · 2027-01-01](https://github.com/Mindcraft1/treylz-builds/releases/tag/v1.4-2027-01-01-b20cf63)
-
-[Download app.treylz.apk](https://github.com/Mindcraft1/treylz-builds/releases/download/v1.4-2027-01-01-b20cf63/app.treylz.apk)
-
-- Record: no empty screen when opened while following a route
