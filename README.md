@@ -8,6 +8,13 @@ Android test builds of Treylz. Open a link on the phone, download, install. It u
 
 ## All builds (newest first, the last 10 are kept)
 
+### [Treylz 1.4 · 2027-01-01](https://github.com/Mindcraft1/treylz-builds/releases/tag/v1.4-2027-01-01-4247e72)
+
+[Download app.treylz.apk](https://github.com/Mindcraft1/treylz-builds/releases/download/v1.4-2027-01-01-4247e72/app.treylz.apk)
+
+- CLAUDE.md: short rules, the design history by topic in docs/design
+- Long rides open fast, and a full phone loses no points while recording
+
 ### [Treylz 1.4 · 2026-12-31](https://github.com/Mindcraft1/treylz-builds/releases/tag/v1.4-2026-12-31-be1012a)
 
 [Download app.treylz.apk](https://github.com/Mindcraft1/treylz-builds/releases/download/v1.4-2026-12-31-be1012a/app.treylz.apk)
@@ -97,10 +104,4 @@ Android test builds of Treylz. Open a link on the phone, download, install. It u
 [Download app.treylz.apk](https://github.com/Mindcraft1/treylz-builds/releases/download/v1.4-2026-12-31-9900d91/app.treylz.apk)
 
 - Goals an older version skipped now sync after the update
-- Route planner shows a route the way the saved route page does
-
-### [Treylz 1.4 · 2026-12-31](https://github.com/Mindcraft1/treylz-builds/releases/tag/v1.4-2026-12-31-a07a1d3)
-
-[Download app.treylz.apk](https://github.com/Mindcraft1/treylz-builds/releases/download/v1.4-2026-12-31-a07a1d3/app.treylz.apk)
-
 - Route planner shows a route the way the saved route page does
