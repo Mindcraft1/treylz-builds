@@ -8,6 +8,12 @@ Android test builds of Treylz. Open a link on the phone, download, install. It u
 
 ## All builds (newest first, the last 10 are kept)
 
+### [Treylz 1.4 · 2027-01-01](https://github.com/Mindcraft1/treylz-builds/releases/tag/v1.4-2027-01-01-8b78d08)
+
+[Download app.treylz.apk](https://github.com/Mindcraft1/treylz-builds/releases/download/v1.4-2027-01-01-8b78d08/app.treylz.apk)
+
+- The route planner in parts: the route and its edits, surfaces, warnings, easier way, layers, saving
+
 ### [Treylz 1.4 · 2027-01-01](https://github.com/Mindcraft1/treylz-builds/releases/tag/v1.4-2027-01-01-4f82c93)
 
 [Download app.treylz.apk](https://github.com/Mindcraft1/treylz-builds/releases/download/v1.4-2027-01-01-4f82c93/app.treylz.apk)
@@ -96,11 +102,4 @@ Android test builds of Treylz. Open a link on the phone, download, install. It u
 - Keep accounts on one device apart: ask before a new account takes the rides there; background sync no longer makes Account & sync flicker
 - Show each setting only where it works; warn about rides only in a browser
 - What's new: Treylz accounts for everyone
-- Sign-up codes: say to look in the spam folder too
-
-### [Treylz 1.4 · 2026-12-31](https://github.com/Mindcraft1/treylz-builds/releases/tag/v1.4-2026-12-31-706cda8)
-
-[Download app.treylz.apk](https://github.com/Mindcraft1/treylz-builds/releases/download/v1.4-2026-12-31-706cda8/app.treylz.apk)
-
-- Show each setting only where it works; warn about rides only in a browser
 - Sign-up codes: say to look in the spam folder too
