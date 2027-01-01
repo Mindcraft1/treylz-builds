@@ -8,6 +8,12 @@ Android test builds of Treylz. Open a link on the phone, download, install. It u
 
 ## All builds (newest first, the last 10 are kept)
 
+### [Treylz 1.4 · 2027-01-01](https://github.com/Mindcraft1/treylz-builds/releases/tag/v1.4-2027-01-01-693166e)
+
+[Download app.treylz.apk](https://github.com/Mindcraft1/treylz-builds/releases/download/v1.4-2027-01-01-693166e/app.treylz.apk)
+
+- Progress tiles: every number is about the whole page behind it
+
 ### [Treylz 1.4 · 2027-01-01](https://github.com/Mindcraft1/treylz-builds/releases/tag/v1.4-2027-01-01-b410134)
 
 [Download app.treylz.apk](https://github.com/Mindcraft1/treylz-builds/releases/download/v1.4-2027-01-01-b410134/app.treylz.apk)
@@ -64,21 +70,3 @@ Android test builds of Treylz. Open a link on the phone, download, install. It u
 - Public builds: keep the newest 10 by when they came out, not by name
 - Photos: never save a ride's photo twice when two looks run at once
 - Timetable: your nearest stop, and any stop to pick
-
-### [Treylz 1.4 · 2026-12-31](https://github.com/Mindcraft1/treylz-builds/releases/tag/v1.4-2026-12-31-90b6a29)
-
-[Download app.treylz.apk](https://github.com/Mindcraft1/treylz-builds/releases/download/v1.4-2026-12-31-90b6a29/app.treylz.apk)
-
-- Timetable shows the next departures in Treylz
-- Following a route: where to go next stands out, also at the turns
-- Live link: send the route's heights and progress
-- Ride page: where you stopped and for how long
-- Following a route: segments that go another way no longer cover it
-- Usage page for admins
-- Goals: draw every goal's picture in the list, also when its progress comes a moment later
-- Account & sync says what happens to your rides; signing in is the only way to add a device
-- Hold back the What's new line about accounts for now
-- Keep accounts on one device apart: ask before a new account takes the rides there; background sync no longer makes Account & sync flicker
-- Show each setting only where it works; warn about rides only in a browser
-- What's new: Treylz accounts for everyone
-- Sign-up codes: say to look in the spam folder too
