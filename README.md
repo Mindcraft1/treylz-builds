@@ -8,6 +8,14 @@ Android test builds of Treylz. Open a link on the phone, download, install. It u
 
 ## All builds (newest first, the last 10 are kept)
 
+### [Treylz 1.4 · 2027-01-02](https://github.com/Mindcraft1/treylz-builds/releases/tag/v1.4-2027-01-02-3e403be)
+
+[Download app.treylz.apk](https://github.com/Mindcraft1/treylz-builds/releases/download/v1.4-2027-01-02-3e403be/app.treylz.apk)
+
+- Stamp and month images: the same short Save button
+- Weekly goal: this week is the bar on the far right
+- Save and Share under an image: short label that fits its button
+
 ### [Treylz 1.4 · 2027-01-01](https://github.com/Mindcraft1/treylz-builds/releases/tag/v1.4-2027-01-01-a6a1c65)
 
 [Download app.treylz.apk](https://github.com/Mindcraft1/treylz-builds/releases/download/v1.4-2027-01-01-a6a1c65/app.treylz.apk)
@@ -62,9 +70,3 @@ Android test builds of Treylz. Open a link on the phone, download, install. It u
 [Download app.treylz.apk](https://github.com/Mindcraft1/treylz-builds/releases/download/v1.4-2027-01-01-55083c1/app.treylz.apk)
 
 - Leave out sports and route types from newer app versions
-
-### [Treylz 1.4 · 2027-01-01](https://github.com/Mindcraft1/treylz-builds/releases/tag/v1.4-2027-01-01-34b63c0)
-
-[Download app.treylz.apk](https://github.com/Mindcraft1/treylz-builds/releases/download/v1.4-2027-01-01-34b63c0/app.treylz.apk)
-
-- All time beside the years: summary card, Stats and Records
