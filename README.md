@@ -8,6 +8,12 @@ Android test builds of Treylz. Open a link on the phone, download, install. It u
 
 ## All builds (newest first, the last 10 are kept)
 
+### [Treylz 1.4 · 2027-01-01](https://github.com/Mindcraft1/treylz-builds/releases/tag/v1.4-2027-01-01-b410134)
+
+[Download app.treylz.apk](https://github.com/Mindcraft1/treylz-builds/releases/download/v1.4-2027-01-01-b410134/app.treylz.apk)
+
+- Import is a small button next to Settings on Activities and Routes
+
 ### [Treylz 1.4 · 2027-01-01](https://github.com/Mindcraft1/treylz-builds/releases/tag/v1.4-2027-01-01-7fa11a5)
 
 [Download app.treylz.apk](https://github.com/Mindcraft1/treylz-builds/releases/download/v1.4-2027-01-01-7fa11a5/app.treylz.apk)
@@ -68,21 +74,6 @@ Android test builds of Treylz. Open a link on the phone, download, install. It u
 - Live link: send the route's heights and progress
 - Ride page: where you stopped and for how long
 - Following a route: segments that go another way no longer cover it
-- Usage page for admins
-- Goals: draw every goal's picture in the list, also when its progress comes a moment later
-- Account & sync says what happens to your rides; signing in is the only way to add a device
-- Hold back the What's new line about accounts for now
-- Keep accounts on one device apart: ask before a new account takes the rides there; background sync no longer makes Account & sync flicker
-- Show each setting only where it works; warn about rides only in a browser
-- What's new: Treylz accounts for everyone
-- Sign-up codes: say to look in the spam folder too
-
-### [Treylz 1.4 · 2026-12-31](https://github.com/Mindcraft1/treylz-builds/releases/tag/v1.4-2026-12-31-fb4a6c6)
-
-[Download app.treylz.apk](https://github.com/Mindcraft1/treylz-builds/releases/download/v1.4-2026-12-31-fb4a6c6/app.treylz.apk)
-
-- Live link: send the route's heights and progress
-- Ride page: where you stopped and for how long
 - Usage page for admins
 - Goals: draw every goal's picture in the list, also when its progress comes a moment later
 - Account & sync says what happens to your rides; signing in is the only way to add a device
