@@ -8,6 +8,12 @@ Android test builds of Treylz. Open a link on the phone, download, install. It u
 
 ## All builds (newest first, the last 10 are kept)
 
+### [Treylz 1.4 · 2027-01-02](https://github.com/Mindcraft1/treylz-builds/releases/tag/v1.4-2027-01-02-3b8f5d2)
+
+[Download app.treylz.apk](https://github.com/Mindcraft1/treylz-builds/releases/download/v1.4-2027-01-02-3b8f5d2/app.treylz.apk)
+
+- Pin where you are without recording
+
 ### [Treylz 1.4 · 2027-01-02](https://github.com/Mindcraft1/treylz-builds/releases/tag/v1.4-2027-01-02-f204d85)
 
 [Download app.treylz.apk](https://github.com/Mindcraft1/treylz-builds/releases/download/v1.4-2027-01-02-f204d85/app.treylz.apk)
@@ -63,9 +69,3 @@ Android test builds of Treylz. Open a link on the phone, download, install. It u
 [Download app.treylz.apk](https://github.com/Mindcraft1/treylz-builds/releases/download/v1.4-2027-01-01-a6a1c65/app.treylz.apk)
 
 - Round trip: Other loops brings new loops each time, Flat finds much flatter ones
-
-### [Treylz 1.4 · 2027-01-01](https://github.com/Mindcraft1/treylz-builds/releases/tag/v1.4-2027-01-01-c752d2d)
-
-[Download app.treylz.apk](https://github.com/Mindcraft1/treylz-builds/releases/download/v1.4-2027-01-01-c752d2d/app.treylz.apk)
-
-- A weekly rhythm: so much time, rides or km every week
