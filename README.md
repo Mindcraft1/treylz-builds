@@ -8,6 +8,12 @@ Android test builds of Treylz. Open a link on the phone, download, install. It u
 
 ## All builds (newest first, the last 10 are kept)
 
+### [Treylz 1.4 · 2027-01-02](https://github.com/Mindcraft1/treylz-builds/releases/tag/v1.4-2027-01-02-91ec400)
+
+[Download app.treylz.apk](https://github.com/Mindcraft1/treylz-builds/releases/download/v1.4-2027-01-02-91ec400/app.treylz.apk)
+
+- Month together: requests are seen, and the page says who's in
+
 ### [Treylz 1.4 · 2027-01-02](https://github.com/Mindcraft1/treylz-builds/releases/tag/v1.4-2027-01-02-186625e)
 
 [Download app.treylz.apk](https://github.com/Mindcraft1/treylz-builds/releases/download/v1.4-2027-01-02-186625e/app.treylz.apk)
@@ -63,10 +69,3 @@ Android test builds of Treylz. Open a link on the phone, download, install. It u
 [Download app.treylz.apk](https://github.com/Mindcraft1/treylz-builds/releases/download/v1.4-2027-01-01-427cf48/app.treylz.apk)
 
 - Reveal after a ride, stamps, so close, and a month together with friends
-
-### [Treylz 1.4 · 2027-01-01](https://github.com/Mindcraft1/treylz-builds/releases/tag/v1.4-2027-01-01-9eccbee)
-
-[Download app.treylz.apk](https://github.com/Mindcraft1/treylz-builds/releases/download/v1.4-2027-01-01-9eccbee/app.treylz.apk)
-
-- Am I getting fitter? Segment times compared at the same heart rate
-- Docs: check that the web app really updated after a merge
