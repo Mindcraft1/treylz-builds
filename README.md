@@ -8,6 +8,12 @@ Android test builds of Treylz. Open a link on the phone, download, install. It u
 
 ## All builds (newest first, the last 10 are kept)
 
+### [Treylz 1.4 · 2027-01-02](https://github.com/Mindcraft1/treylz-builds/releases/tag/v1.4-2027-01-02-6554254)
+
+[Download app.treylz.apk](https://github.com/Mindcraft1/treylz-builds/releases/download/v1.4-2027-01-02-6554254/app.treylz.apk)
+
+- From friends: one bell on Home for requests and news
+
 ### [Treylz 1.4 · 2027-01-02](https://github.com/Mindcraft1/treylz-builds/releases/tag/v1.4-2027-01-02-1f95d04)
 
 [Download app.treylz.apk](https://github.com/Mindcraft1/treylz-builds/releases/download/v1.4-2027-01-02-1f95d04/app.treylz.apk)
@@ -63,9 +69,3 @@ Android test builds of Treylz. Open a link on the phone, download, install. It u
 [Download app.treylz.apk](https://github.com/Mindcraft1/treylz-builds/releases/download/v1.4-2027-01-01-bf90a41/app.treylz.apk)
 
 - Famous mountains on stamps as people know them: well-known side, fine heights, light and shadow
-
-### [Treylz 1.4 · 2027-01-01](https://github.com/Mindcraft1/treylz-builds/releases/tag/v1.4-2027-01-01-1fc0c3a)
-
-[Download app.treylz.apk](https://github.com/Mindcraft1/treylz-builds/releases/download/v1.4-2027-01-01-1fc0c3a/app.treylz.apk)
-
-- Am I getting fitter? Counts the attempts until there's an answer, and hints at a strap
