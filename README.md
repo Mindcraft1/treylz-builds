@@ -8,6 +8,12 @@ Android test builds of Treylz. Open a link on the phone, download, install. It u
 
 ## All builds (newest first, the last 10 are kept)
 
+### [Treylz 1.4 · 2027-01-02](https://github.com/Mindcraft1/treylz-builds/releases/tag/v1.4-2027-01-02-8c5778f)
+
+[Download app.treylz.apk](https://github.com/Mindcraft1/treylz-builds/releases/download/v1.4-2027-01-02-8c5778f/app.treylz.apk)
+
+- The update card always gives the newest build
+
 ### [Treylz 1.4 · 2027-01-02](https://github.com/Mindcraft1/treylz-builds/releases/tag/v1.4-2027-01-02-3b8f5d2)
 
 [Download app.treylz.apk](https://github.com/Mindcraft1/treylz-builds/releases/download/v1.4-2027-01-02-3b8f5d2/app.treylz.apk)
@@ -63,9 +69,3 @@ Android test builds of Treylz. Open a link on the phone, download, install. It u
 - Stamp and month images: the same short Save button
 - Weekly goal: this week is the bar on the far right
 - Save and Share under an image: short label that fits its button
-
-### [Treylz 1.4 · 2027-01-01](https://github.com/Mindcraft1/treylz-builds/releases/tag/v1.4-2027-01-01-a6a1c65)
-
-[Download app.treylz.apk](https://github.com/Mindcraft1/treylz-builds/releases/download/v1.4-2027-01-01-a6a1c65/app.treylz.apk)
-
-- Round trip: Other loops brings new loops each time, Flat finds much flatter ones
